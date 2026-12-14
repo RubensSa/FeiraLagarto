@@ -54,28 +54,8 @@ var CONTEUDO = {
   equipe: [
     {
       nome: "Pedro Henrique dos Santos Lino",
-      funcao: "[TEXTO DA EQUIPE: função de Pedro no projeto, ex.: gerente do projeto, fotografia, textos]",
+      funcao: "Estudante do Instituto Federal de Sergipe e responsável pelo projeto: planejamento, pesquisa, organização dos conteúdos e publicação do site.",
       foto: { arquivo: "img/equipe-01.jpg", alt: "Foto de Pedro Henrique dos Santos Lino", legenda: "", credito: "[TEXTO DA EQUIPE: quem tirou a foto]", autorizada: false }
-    },
-    {
-      nome: "[TEXTO DA EQUIPE: nome completo do integrante 2]",
-      funcao: "[TEXTO DA EQUIPE: função no projeto]",
-      foto: { arquivo: "img/equipe-02.jpg", alt: "Foto do integrante 2", legenda: "", credito: "[TEXTO DA EQUIPE: quem tirou a foto]", autorizada: false }
-    },
-    {
-      nome: "[TEXTO DA EQUIPE: nome completo do integrante 3]",
-      funcao: "[TEXTO DA EQUIPE: função no projeto]",
-      foto: { arquivo: "img/equipe-03.jpg", alt: "Foto do integrante 3", legenda: "", credito: "[TEXTO DA EQUIPE: quem tirou a foto]", autorizada: false }
-    },
-    {
-      nome: "[TEXTO DA EQUIPE: nome completo do integrante 4]",
-      funcao: "[TEXTO DA EQUIPE: função no projeto]",
-      foto: { arquivo: "img/equipe-04.jpg", alt: "Foto do integrante 4", legenda: "", credito: "[TEXTO DA EQUIPE: quem tirou a foto]", autorizada: false }
-    },
-    {
-      nome: "[TEXTO DA EQUIPE: nome completo do integrante 5 — apague este bloco { ... } se a equipe tiver 4 pessoas]",
-      funcao: "[TEXTO DA EQUIPE: função no projeto]",
-      foto: { arquivo: "img/equipe-05.jpg", alt: "Foto do integrante 5", legenda: "", credito: "[TEXTO DA EQUIPE: quem tirou a foto]", autorizada: false }
     }
   ],
 
