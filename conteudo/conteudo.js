@@ -279,11 +279,17 @@ var CONTEUDO = {
       // Relatos/entrevistas feitos pela equipe.
       // IMPORTANTE (LGPD): só publique com a autorização de uso de imagem e voz assinada.
       // Mude "autorizada" da foto para true quando a autorização estiver assinada.
+      // Para preencher uma entrevista, troque só os textos entre aspas de cada campo:
+      //   relato    → trecho da entrevista, com as palavras da própria pessoa
+      //   nome      → nome do entrevistado (ou só o primeiro nome, se ele preferir)
+      //   descricao → breve apresentação da pessoa
+      //   foto      → retrato; credito = integrante que tirou a foto
       relatos: [
+        // ---------- ENTREVISTADO 1 ----------
         {
-          nome: "[TEXTO DA EQUIPE: nome do entrevistado (ou só o primeiro nome, se ele preferir)]",
-          descricao: "[TEXTO DA EQUIPE: quem é, ex.: vaqueiro há 20 anos]",
-          relato: "[TEXTO DA EQUIPE: trecho da entrevista, com as palavras do entrevistado]",
+          nome: "[TEXTO DA EQUIPE: nome do entrevistado 1 (ou só o primeiro nome, se ele preferir)]",
+          descricao: "[TEXTO DA EQUIPE: breve apresentação, ex.: vaqueiro há 20 anos, competidor ou criador de cavalos]",
+          relato: "[TEXTO DA EQUIPE: trecho da entrevista 1, com as palavras do entrevistado]",
           foto: {
             arquivo: "img/relato-01.jpg",
             autorizada: false,   // true só depois da autorização de imagem e voz assinada
@@ -293,10 +299,11 @@ var CONTEUDO = {
             credito: "[TEXTO DA EQUIPE: nome do integrante que tirou a foto]"
           }
         },
+        // ---------- ENTREVISTADO 2 ----------
         {
-          nome: "[TEXTO DA EQUIPE: nome do entrevistado 2]",
-          descricao: "[TEXTO DA EQUIPE: quem é, ex.: esposa de vaqueiro, dona de barraca]",
-          relato: "[TEXTO DA EQUIPE: trecho da entrevista, com as palavras do entrevistado]",
+          nome: "[TEXTO DA EQUIPE: nome do entrevistado 2 (ou só o primeiro nome, se ele preferir)]",
+          descricao: "[TEXTO DA EQUIPE: breve apresentação, ex.: esposa de vaqueiro, comerciante, organizador de eventos ou morador de Lagarto]",
+          relato: "[TEXTO DA EQUIPE: trecho da entrevista 2, com as palavras do entrevistado]",
           foto: {
             arquivo: "img/relato-02.jpg",
             autorizada: false,   // true só depois da autorização de imagem e voz assinada
@@ -373,7 +380,8 @@ var CONTEUDO = {
         "Para quem sai de Aracaju, o acesso a Lagarto pode ser feito pelas rodovias estaduais que ligam a capital ao município. Ao chegar à cidade, utilize o endereço do parque escolhido no GPS para encontrar a entrada correta. Também é possível utilizar transporte coletivo, táxis ou mototáxis, conforme a disponibilidade."
       ],
       epoca: [
-        "[TEXTO DA EQUIPE: época em que acontecem os principais eventos e onde acompanhar a programação]"
+        "As vaquejadas em Lagarto acontecem em diferentes períodos do ano, de acordo com o calendário dos parques e dos organizadores. A programação pode incluir competições, apresentações musicais, exposições e outras atividades relacionadas à cultura nordestina.",
+        "Para acompanhar os principais eventos, datas, horários, atrações e inscrições, é importante consultar as redes sociais oficiais dos parques e dos organizadores. Dessa forma, visitantes e competidores podem se planejar e acompanhar as novidades da programação."
       ],
       foto: {
         arquivo: "img/visitante-parque.jpg",
@@ -386,15 +394,30 @@ var CONTEUDO = {
         licencaUrl: "https://creativecommons.org/licenses/by-sa/3.0/"
       }
     },
-    // Uma dica por item
+    // Uma dica por item: { titulo: "...", texto: "..." }
     dicas: [
-      "[TEXTO DA EQUIPE: dica 1 para quem vai pela primeira vez]",
-      "[TEXTO DA EQUIPE: dica 2]",
-      "[TEXTO DA EQUIPE: dica 3]",
-      "[TEXTO DA EQUIPE: dica 4]",
-      "[TEXTO DA EQUIPE: dica 5]"
+      {
+        titulo: "Confira a programação",
+        texto: "Antes de sair de casa, consulte a programação oficial do evento. Verifique os horários das competições, atrações musicais, abertura dos portões e possíveis alterações na programação."
+      },
+      {
+        titulo: "Use roupas confortáveis",
+        texto: "Prefira roupas leves e confortáveis, além de calçados adequados para caminhar pelo parque. Como os eventos podem durar várias horas, é importante estar preparado para aproveitar o dia ou a noite."
+      },
+      {
+        titulo: "Leve dinheiro e meios de pagamento",
+        texto: "Verifique antecipadamente quais formas de pagamento são aceitas no evento. Levar dinheiro em espécie e ter um cartão ou Pix disponível pode facilitar a compra de alimentos, bebidas e outros produtos."
+      },
+      {
+        titulo: "Respeite as áreas de competição",
+        texto: "Durante as disputas, respeite os espaços destinados aos competidores, vaqueiros e animais. Evite entrar na pista ou ultrapassar áreas de segurança e siga sempre as orientações da organização."
+      },
+      {
+        titulo: "Aproveite a cultura local",
+        texto: "Aproveite a oportunidade para conhecer melhor a cultura nordestina. Além das competições, prestigie as apresentações musicais, experimente a culinária regional e conheça as tradições que fazem parte da identidade de Lagarto."
+      }
     ],
-    contatoIntro: "[TEXTO DA EQUIPE: uma frase convidando o visitante a mandar dúvidas ou sugestões]"
+    contatoIntro: "Tem alguma dúvida, sugestão ou história sobre a vaquejada em Lagarto para compartilhar? Envie sua mensagem pelo formulário abaixo."
   },
 
   /* ==================================================================

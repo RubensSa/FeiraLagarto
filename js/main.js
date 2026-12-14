@@ -335,6 +335,11 @@
     document.querySelectorAll("[data-lista]").forEach(function (alvo) {
       var itens = pegar(alvo.getAttribute("data-lista")) || [];
       itens.forEach(function (t) {
+        if (t && typeof t === "object") { // item com título: { titulo, texto }
+          alvo.appendChild(el("li", { class: "item-com-titulo", html:
+            '<strong class="item-titulo">' + textoComMarcadores(t.titulo) + "</strong> " + textoComMarcadores(t.texto) }));
+          return;
+        }
         alvo.appendChild(el("li", { html: textoComMarcadores(t), class: ehMarcador(t) ? "marcador-item" : "" }));
       });
     });

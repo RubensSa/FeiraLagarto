@@ -444,6 +444,7 @@ main:focus { outline: none; }
   background: var(--caatinga); border: 2px solid var(--couro-escuro);
 }
 .lista-dicas li.marcador-item { background: var(--marcador-fundo); border-style: dashed; }
+.item-titulo { display: block; font-weight: 800; color: var(--couro-escuro); margin-bottom: 0.25rem; }
 .mapa-caixa {
   border: 4px solid var(--couro-escuro); border-radius: var(--raio); overflow: hidden; box-shadow: 6px 6px 0 var(--caatinga);
   background: var(--areia-escura) var(--padrao-xilo); min-height: 18rem; display: flex;
