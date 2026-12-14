@@ -16,7 +16,7 @@
       ["integrantes", "Integrantes"], ["origem", "Origem do projeto"], ["referencias", "Referências"] ] },
     { pagina: "vaquejada", href: "vaquejada.html", rotulo: "A Vaquejada", secoes: [
       ["historia", "Origem e história"], ["disputa", "Como funciona uma disputa"],
-      ["lagarto", "Lagarto, Capital da Vaquejada"], ["cultura", "Cultura, legislação e bem-estar animal"] ] },
+      ["lagarto", "Lagarto, Capital Nacional da Vaquejada"], ["cultura", "Cultura, legislação e bem-estar animal"] ] },
     { pagina: "dia-a-dia", href: "dia-a-dia.html", rotulo: "No dia a dia", secoes: [
       ["vaqueiros", "Vaqueiros e famílias"], ["musica", "Aboio, forró e música"],
       ["comidas", "Comidas e festa"], ["galeria", "Galeria de fotos"] ] },
@@ -144,8 +144,45 @@
   function creditoTexto(foto) {
     var partes = [];
     if (foto.legenda) partes.push('<span class="legenda">' + textoComMarcadores(foto.legenda) + "</span>");
-    if (foto.credito) partes.push('<span class="credito">Foto: ' + textoComMarcadores(foto.credito) + "</span>");
+    if (foto.credito) {
+      var autor = textoComMarcadores(foto.credito);
+      if (foto.fonte) autor = linkExterno(foto.fonte, autor);
+      var extra = "";
+      if (foto.licenca) {
+        extra = " — " + (foto.licencaUrl ? linkExterno(foto.licencaUrl, escapar(foto.licenca)) : escapar(foto.licenca));
+        if (foto.fonte) extra += ", via Wikimedia Commons";
+      }
+      partes.push('<span class="credito">Foto: ' + autor + extra + "</span>");
+    }
     return partes.join("");
+  }
+
+  function linkExterno(url, htmlTexto) {
+    return '<a href="' + escapar(url) + '" target="_blank" rel="noopener noreferrer">' + htmlTexto +
+      '<span class="sr-only"> (abre em nova aba)</span></a>';
+  }
+
+  /* ---------- Créditos das imagens de terceiros (página Quem somos) ---------- */
+  function coletarFotosComFonte(obj, lista, vistos) {
+    if (!obj || typeof obj !== "object") return;
+    if (obj.arquivo && obj.fonte && !vistos[obj.arquivo]) { vistos[obj.arquivo] = true; lista.push(obj); }
+    Object.keys(obj).forEach(function (k) { coletarFotosComFonte(obj[k], lista, vistos); });
+  }
+
+  function montarCreditos() {
+    var alvo = document.getElementById("lista-creditos");
+    if (!alvo) return;
+    var fotos = [];
+    coletarFotosComFonte(C, fotos, {});
+    fotos.sort(function (a, b) { return chaveOrdem(a.credito).localeCompare(chaveOrdem(b.credito), "pt-BR"); });
+    fotos.forEach(function (f) {
+      var desc = String(f.legenda || "").replace(/^Imagem ilustrativa:\s*/i, "");
+      alvo.appendChild(el("li", { html:
+        escapar(f.credito) + ". " + escapar(desc) + " Fotografia. Wikimedia Commons. Licença: " +
+        (f.licencaUrl ? linkExterno(f.licencaUrl, escapar(f.licenca)) : escapar(f.licenca)) +
+        ". Disponível em: " + linkExterno(f.fonte, escapar(f.fonte)) +
+        ". Imagem redimensionada e comprimida para o site (arquivo " + escapar(f.arquivo) + ")." }));
+    });
   }
 
   function figura(foto, opcoes) {
@@ -282,10 +319,8 @@
         el("p", null, [el("a", { href: "lgpd.html", class: "rodape-lgpd", text: "Política de privacidade (LGPD)" })])
       ])
     ]));
-    alvo.appendChild(el("p", { class: "rodape-aviso" }, [
-      el("strong", { text: "Todo o conteúdo deste site foi produzido pela equipe." }),
-      " Textos e fotos autorais — " + new Date().getFullYear() + "."
-    ]));
+    alvo.appendChild(el("p", { class: "rodape-aviso", html: textoComMarcadores(s.avisoRodape || "") + " " +
+      '<a href="quem-somos.html#creditos-imagens">Créditos das imagens</a>.' }));
   }
 
   /* ---------- Preenchimento genérico: data-texto / data-foto / data-lista ---------- */
@@ -312,7 +347,7 @@
     var foto = C.inicio.hero.foto;
     alvo.appendChild(imagem(foto, { classe: "hero-imagem", eager: true }));
     var cred = document.getElementById("hero-credito");
-    if (cred && foto.credito) cred.innerHTML = "Foto: " + textoComMarcadores(foto.credito);
+    if (cred) cred.innerHTML = creditoTexto(foto);
   }
 
   function montarCards() {
@@ -647,6 +682,7 @@
     montarCards();
     montarEquipe();
     montarReferencias();
+    montarCreditos();
     montarRelatos();
     montarGaleria();
     montarMapa();

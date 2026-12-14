@@ -109,6 +109,13 @@ No mesmo bloco da foto, em `conteudo.js`, preencha:
 - `legenda`: frase curta que aparece abaixo da foto.
 - `credito`: nome do integrante que tirou a foto (aparece como "Foto: Nome").
 
+### Fotos de terceiros (Wikimedia Commons)
+O site já vem com 19 fotos de licença livre, baixadas do Wikimedia Commons. Nelas, além de `alt`, `legenda` e `credito`, há três campos a mais:
+- `fonte`: link da página da foto no Wikimedia Commons;
+- `licenca` e `licencaUrl`: nome e link da licença (ex.: CC BY-SA 4.0).
+
+Com esses campos, o site mostra "Foto: Autor — Licença, via Wikimedia Commons" com links e monta sozinho a lista **Créditos das imagens** na página Quem somos. Fotos que não foram feitas em Lagarto têm "Imagem ilustrativa:" na legenda. Para trocar uma delas por uma foto da equipe, coloque o arquivo novo com o mesmo nome e apague as linhas `fonte`, `licenca` e `licencaUrl` daquela foto.
+
 ### Lista de arquivos de foto esperados
 
 | Arquivo | Onde aparece |

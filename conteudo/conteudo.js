@@ -41,7 +41,9 @@ var CONTEUDO = {
     curso: "[TEXTO DA EQUIPE: nome do curso e turma]",
     professora: "[TEXTO DA EQUIPE: nome completo da professora orientadora]",
     semestre: "2026.2",
-    emailContato: "[TEXTO DA EQUIPE: e-mail de contato da equipe]"
+    emailContato: "[TEXTO DA EQUIPE: e-mail de contato da equipe]",
+    // Aviso no fim do rodapé de todas as páginas
+    avisoRodape: "Textos produzidos pela equipe. Fotografias de terceiros publicadas sob licenças livres (Creative Commons ou domínio público), com autor e licença indicados em cada imagem."
   },
 
   /* ------------------------------------------------------------------
@@ -84,33 +86,38 @@ var CONTEUDO = {
     hero: {
       titulo: "Vaquejada em Lagarto-SE",
       subtitulo: "a Sergipanidade no nosso dia a dia",
-      chamada: "[TEXTO DA EQUIPE: uma ou duas frases de chamada convidando o visitante a conhecer o site]",
+      chamada: "Descubra a história, a cultura e as tradições que fazem de Lagarto-SE a Capital Nacional da Vaquejada. Uma manifestação que atravessa gerações e representa a identidade do povo sergipano.",
       foto: {
         arquivo: "img/home-hero.jpg",
-        autorizada: false,   // true = foto pronta e autorizada; false = mostra o quadro "Foto da equipe"
-        descricao: "[FOTO DA EQUIPE: foto horizontal de destaque, de preferência vaqueiros e boi na pista do parque em Lagarto, de preferência no fim da tarde]",
-        alt: "[TEXTO DA EQUIPE: descreva a foto de destaque para quem usa leitor de tela]",
-        legenda: "",
-        credito: "[TEXTO DA EQUIPE: nome do integrante que tirou a foto]"
+        autorizada: true,
+        alt: "Vaqueiros a cavalo correndo na pista de areia de um parque de vaquejada, com árvores da caatinga ao fundo",
+        legenda: "Imagem ilustrativa: vaquejada em Bonfim do Piauí (PI), 2022.",
+        credito: "Bunker2023",
+        fonte: "https://commons.wikimedia.org/wiki/File:Vaquejada_no_interior_do_Piau%C3%AD.jpg",
+        licenca: "CC BY-SA 4.0",
+        licencaUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
       }
     },
     resumo: {
       texto: [
-        "[TEXTO DA EQUIPE: resumo do projeto — o que é o site, qual o tema e o que o visitante vai encontrar. Sugestão: 2 a 3 parágrafos]"
+        "A vaquejada faz parte da história e da identidade cultural de Lagarto, em Sergipe. Muito mais que uma competição, ela representa uma tradição nordestina construída ao longo de gerações, reunindo vaqueiros, criadores, famílias e admiradores da cultura sertaneja.",
+        "Este projeto tem como objetivo apresentar a importância da vaquejada para a cidade, contando sua origem, sua evolução e sua influência na vida da população. Aqui, você encontrará informações sobre as competições, os parques, os costumes, a música e as manifestações culturais que fazem parte desse universo."
       ],
       foto: {
         arquivo: "img/home-resumo.jpg",
-        autorizada: false,   // true = foto pronta e autorizada; false = mostra o quadro "Foto da equipe"
-        descricao: "[FOTO DA EQUIPE: a equipe reunida em um evento de vaquejada ou trabalhando no projeto]",
-        alt: "[TEXTO DA EQUIPE: descrição da foto para leitores de tela]",
-        legenda: "[TEXTO DA EQUIPE: legenda curta da foto]",
-        credito: "[TEXTO DA EQUIPE: nome do integrante que tirou a foto]"
+        autorizada: true,
+        alt: "Multidão de vaqueiros a cavalo, com chapéus e roupas coloridas, reunidos na abertura de uma vaquejada",
+        legenda: "Imagem ilustrativa: abertura da Vaquejada de Serrinha (BA), 2009.",
+        credito: "Secom Bahia",
+        fonte: "https://commons.wikimedia.org/wiki/File:Vaquejada_de_Serrinha_2009.jpg",
+        licenca: "CC BY 2.0",
+        licencaUrl: "https://creativecommons.org/licenses/by/2.0/"
       }
     },
     // Frase curta que aparece em cada card de navegação (opcional trocar)
     cards: {
       "quem-somos": "Conheça a equipe e a origem do projeto.",
-      "vaquejada": "Origem, regras da disputa e Lagarto, Capital da Vaquejada.",
+      "vaquejada": "Origem, regras da disputa e Lagarto, Capital Nacional da Vaquejada.",
       "dia-a-dia": "Vaqueiros, famílias, música, comida e a galeria de fotos.",
       "visitante": "Onde fica, como chegar e dicas para a primeira visita.",
       "lgpd": "Como tratamos dados pessoais e uso de imagem."
@@ -121,21 +128,25 @@ var CONTEUDO = {
      PÁGINA: QUEM SOMOS (quem-somos.html)
      ================================================================== */
   quemSomos: {
-    introducao: "[TEXTO DA EQUIPE: uma frase apresentando a equipe]",
+    introducao: "Somos uma equipe de estudantes do Instituto Federal de Sergipe que desenvolveu este projeto para valorizar e apresentar a importância da vaquejada na identidade cultural de Lagarto.",
     origem: {
       sergipanidade: [
-        "[TEXTO DA EQUIPE: o que é Sergipanidade, com as palavras da equipe e citando as referências usadas. Sugestão: 2 a 3 parágrafos]"
+        "A Sergipanidade representa o conjunto de costumes, tradições, manifestações culturais e características que formam a identidade do povo sergipano. Está presente na música, na culinária, nas festas populares, no modo de falar e nas atividades tradicionais que passam de geração em geração.",
+        "Em Lagarto, a vaquejada é uma das manifestações que ajudam a representar essa identidade. Sua presença na história do município demonstra como as tradições do interior continuam influenciando a cultura, a economia e a vida das comunidades."
       ],
       porQueVaquejada: [
-        "[TEXTO DA EQUIPE: por que a equipe escolheu a vaquejada e Lagarto como tema; qual a relação de vocês com o assunto. Sugestão: 2 a 3 parágrafos]"
+        "Escolhemos a vaquejada porque ela possui uma ligação histórica muito forte com Lagarto e representa uma parte importante da cultura nordestina. A cidade possui uma tradição reconhecida nacionalmente, sendo palco de competições e eventos que atraem visitantes de diferentes regiões.",
+        "Nosso objetivo é mostrar que a vaquejada não está presente apenas nas pistas de competição, mas também nas relações sociais, nas festas, no comércio e na memória de muitas famílias. Por meio deste projeto, queremos valorizar essa história e compartilhar um pouco da identidade cultural lagartense."
       ],
       foto: {
         arquivo: "img/origem-projeto.jpg",
-        autorizada: false,   // true = foto pronta e autorizada; false = mostra o quadro "Foto da equipe"
-        descricao: "[FOTO DA EQUIPE: a equipe em uma reunião de planejamento ou visita de campo]",
-        alt: "[TEXTO DA EQUIPE: descrição da foto para leitores de tela]",
-        legenda: "[TEXTO DA EQUIPE: legenda curta]",
-        credito: "[TEXTO DA EQUIPE: nome do integrante que tirou a foto]"
+        autorizada: true,
+        alt: "Integrantes do Grupo Folclórico Parafusos, vestidos com saias brancas rodadas e gorros pontudos, dançando à noite",
+        legenda: "Grupo Folclórico Parafusos, de Lagarto, no Encontro Cultural de Laranjeiras (SE), 2004.",
+        credito: "Maria Eugenia Tita",
+        fonte: "https://commons.wikimedia.org/wiki/File:Grupo_Folcl%C3%B3rico_Parafusos_-_6461_008.jpg",
+        licenca: "CC BY 4.0",
+        licencaUrl: "https://creativecommons.org/licenses/by/4.0/"
       }
     }
   },
@@ -197,64 +208,80 @@ var CONTEUDO = {
      PÁGINA: A VAQUEJADA (vaquejada.html)
      ================================================================== */
   vaquejada: {
-    introducao: "[TEXTO DA EQUIPE: uma ou duas frases apresentando esta página]",
+    introducao: "Conheça a origem da vaquejada, entenda como funcionam as competições e descubra por que Lagarto se tornou uma referência nacional nessa tradição nordestina.",
     historia: {
       texto: [
-        "[TEXTO DA EQUIPE: origem e história da vaquejada, do trabalho no campo até virar esporte e festa. Sugestão: 3 a 4 parágrafos, citando as fontes]"
+        "A vaquejada possui suas raízes nas atividades rurais do Nordeste brasileiro, quando os vaqueiros precisavam reunir e conduzir o gado pelas propriedades. Com o passar do tempo, essas atividades passaram a fazer parte de encontros e disputas entre trabalhadores do campo, dando origem às competições que conhecemos atualmente.",
+        "Em Lagarto, a história da vaquejada ganhou destaque na década de 1960. Em fevereiro de 1963, Landulfo José de Almeida e seus companheiros organizaram a primeira vaquejada da região. O sucesso do evento levou à realização de uma segunda edição no mesmo ano, durante as festividades de Nossa Senhora da Piedade e a exposição agropecuária.",
+        "Desde então, a tradição cresceu e passou a reunir competidores, criadores de cavalos, comerciantes e visitantes. A vaquejada deixou de ser apenas uma atividade ligada ao trabalho rural e se consolidou como uma manifestação esportiva, cultural e econômica de grande importância para o Nordeste.",
+        "Atualmente, Lagarto mantém viva essa tradição por meio de seus parques, competições e eventos, preservando uma história que atravessa gerações."
       ],
       foto: {
         arquivo: "img/vaquejada-historia.jpg",
-        autorizada: false,   // true = foto pronta e autorizada; false = mostra o quadro "Foto da equipe"
-        descricao: "[FOTO DA EQUIPE: objetos tradicionais do vaqueiro (gibão, chapéu de couro, sela) ou um vaqueiro mais antigo]",
-        alt: "[TEXTO DA EQUIPE: descrição da foto para leitores de tela]",
-        legenda: "[TEXTO DA EQUIPE: legenda curta]",
-        credito: "[TEXTO DA EQUIPE: nome do integrante que tirou a foto]"
+        autorizada: true,
+        alt: "Peças de couro do vaqueiro penduradas numa parede: chapéu, gibão, bolsas, arreios e outros equipamentos de montaria",
+        legenda: "Imagem ilustrativa: equipamentos de couro usados por vaqueiros do Nordeste.",
+        credito: "Wilfredo Rodríguez (Wilfredor)",
+        fonte: "https://commons.wikimedia.org/wiki/File:Tools_used_by_Brazil%27s_Nordest_Cowboys_and_Vaquejada.jpg",
+        licenca: "CC0 (domínio público)",
+        licencaUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
       }
     },
     disputa: {
       texto: [
-        "[TEXTO DA EQUIPE: como funciona uma disputa — dupla de vaqueiros (puxador e esteireiro), faixa, pontuação, categorias. Sugestão: 2 a 3 parágrafos]"
+        "A vaquejada tradicional é realizada por uma dupla de vaqueiros montados a cavalo, que trabalha em conjunto para conduzir o boi até uma área demarcada na pista. Cada integrante possui uma função específica: o esteireiro auxilia no direcionamento do animal, enquanto o puxador realiza a manobra prevista no regulamento da competição.",
+        "As disputas seguem regras próprias, com áreas delimitadas e critérios de pontuação. O desempenho da dupla depende de habilidade, treinamento, comunicação e sintonia entre os vaqueiros e seus cavalos."
       ],
       // Passos da disputa, um por item (aparecem numerados)
       passos: [
-        "[TEXTO DA EQUIPE: passo 1 da disputa]",
-        "[TEXTO DA EQUIPE: passo 2 da disputa]",
-        "[TEXTO DA EQUIPE: passo 3 da disputa]",
-        "[TEXTO DA EQUIPE: passo 4 da disputa]"
+        "O boi é liberado na pista e a dupla inicia o acompanhamento durante a corrida.",
+        "O esteireiro auxilia a manter o animal na direção adequada dentro da faixa de competição.",
+        "O puxador realiza a manobra de derrubada na área demarcada, conforme as regras da prova.",
+        "A arbitragem avalia o resultado e registra a pontuação da dupla."
       ],
       foto: {
         arquivo: "img/vaquejada-disputa.jpg",
-        autorizada: false,   // true = foto pronta e autorizada; false = mostra o quadro "Foto da equipe"
-        descricao: "[FOTO DA EQUIPE: dupla de vaqueiros durante a corrida, com a faixa visível]",
-        alt: "[TEXTO DA EQUIPE: descrição da foto para leitores de tela]",
-        legenda: "[TEXTO DA EQUIPE: legenda curta]",
-        credito: "[TEXTO DA EQUIPE: nome do integrante que tirou a foto]"
+        autorizada: true,
+        alt: "Dupla de vaqueiros a cavalo na pista de areia no momento em que o boi é derrubado dentro da faixa",
+        legenda: "Imagem ilustrativa: derrubada do boi na faixa durante uma vaquejada, 2025.",
+        credito: "Negrosoousa",
+        fonte: "https://commons.wikimedia.org/wiki/File:Pratica_de_vaquejada_-_derrubada_do_boi_na_faixa_-_Negrosoousa.jpg",
+        licenca: "CC BY-SA 4.0",
+        licencaUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
       }
     },
     lagarto: {
       texto: [
-        "[TEXTO DA EQUIPE: por que Lagarto é chamada de Capital da Vaquejada — parques, eventos, economia, tradição. Sugestão: 2 a 4 parágrafos]"
+        "Lagarto possui uma relação histórica com a vaquejada, especialmente desde as primeiras competições organizadas na década de 1960. Ao longo dos anos, a cidade se tornou referência para o esporte, recebendo competidores, criadores e visitantes de diversas partes do Brasil.",
+        "Entre os principais espaços ligados a essa tradição estão o Parque Zezé Rocha e o Parque das Palmeiras, que recebem competições e grandes eventos. Esses locais contribuem para manter viva a cultura da vaquejada e fortalecer a presença de Lagarto no cenário nacional.",
+        "Em julho de 2024, foi sancionada a Lei Federal nº 14.930, que concedeu oficialmente ao município o título de Capital Nacional da Vaquejada. Esse reconhecimento representa a importância histórica, cultural e esportiva da atividade para a cidade."
       ],
       foto: {
         arquivo: "img/vaquejada-lagarto.jpg",
-        autorizada: false,   // true = foto pronta e autorizada; false = mostra o quadro "Foto da equipe"
-        descricao: "[FOTO DA EQUIPE: o parque de vaquejada de Lagarto ou um ponto conhecido da cidade]",
-        alt: "[TEXTO DA EQUIPE: descrição da foto para leitores de tela]",
-        legenda: "[TEXTO DA EQUIPE: legenda curta]",
-        credito: "[TEXTO DA EQUIPE: nome do integrante que tirou a foto]"
+        autorizada: true,
+        alt: "Paisagem rural com cerca de madeira, campo verde, casas e árvores sob céu azul",
+        legenda: "Povoado Crioulo de Cima, zona rural de Lagarto (SE), 2025.",
+        credito: "Jeremy Jacinto",
+        fonte: "https://commons.wikimedia.org/wiki/File:Crioulo_de_cima.jpg",
+        licenca: "CC0 (domínio público)",
+        licencaUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
       }
     },
     cultura: {
       texto: [
-        "[TEXTO DA EQUIPE: a vaquejada como patrimônio cultural, o que diz a legislação (cite as leis pesquisadas pela equipe) e as regras de bem-estar animal. Sugestão: 3 a 4 parágrafos]"
+        "A vaquejada representa uma manifestação cultural importante para diversas comunidades nordestinas. Em Lagarto, ela está relacionada à história rural, às festas populares, à criação de cavalos e às tradições transmitidas entre diferentes gerações.",
+        "Além do aspecto cultural e esportivo, a prática exige atenção às normas de proteção e bem-estar animal. As competições devem respeitar a legislação vigente, com fiscalização, acompanhamento adequado e utilização dos equipamentos de proteção exigidos.",
+        "Valorizar a tradição também significa reconhecer a responsabilidade de preservar os animais envolvidos nas atividades. O respeito às normas de segurança e ao bem-estar animal é fundamental para que as práticas culturais sejam realizadas de maneira responsável."
       ],
       foto: {
         arquivo: "img/vaquejada-cultura.jpg",
-        autorizada: false,   // true = foto pronta e autorizada; false = mostra o quadro "Foto da equipe"
-        descricao: "[FOTO DA EQUIPE: cuidados com os animais — protetor de cauda, colchão de areia na pista ou veterinário]",
-        alt: "[TEXTO DA EQUIPE: descrição da foto para leitores de tela]",
-        legenda: "[TEXTO DA EQUIPE: legenda curta]",
-        credito: "[TEXTO DA EQUIPE: nome do integrante que tirou a foto]"
+        autorizada: true,
+        alt: "Vaqueiros com gibões e chapéus de couro, montados a cavalo entre galhos secos da caatinga",
+        legenda: "Imagem ilustrativa: vaqueiros na caatinga, 2007.",
+        credito: "João Monteiro Neto",
+        fonte: "https://commons.wikimedia.org/wiki/File:Vaqueiros_em_posi%C3%A7%C3%A3o_de_guarda_na_Caatinga-Foto_Joao_Monteiro_Neto.jpeg",
+        licenca: "CC BY-SA 4.0",
+        licencaUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
       }
     }
   },
@@ -263,10 +290,11 @@ var CONTEUDO = {
      PÁGINA: VAQUEJADA NO DIA A DIA (dia-a-dia.html)
      ================================================================== */
   diaADia: {
-    introducao: "[TEXTO DA EQUIPE: uma ou duas frases apresentando esta página]",
+    introducao: "A vaquejada vai muito além das competições. Ela está presente na rotina de vaqueiros, nas famílias, nas músicas, na culinária e nos encontros que movimentam Lagarto.",
     vaqueiros: {
       texto: [
-        "[TEXTO DA EQUIPE: como a vaquejada está na rotina de vaqueiros e famílias de Lagarto. Sugestão: 2 parágrafos]"
+        "Os vaqueiros são personagens fundamentais para a história da vaquejada. Sua relação com os cavalos, o conhecimento do campo e a dedicação ao esporte representam uma tradição que continua presente na vida de muitas famílias lagartenses.",
+        "Durante o ano, competidores e criadores dedicam tempo aos treinamentos, aos cuidados com os animais e à preparação para os eventos. Para muitos, a vaquejada representa uma paixão que atravessa gerações, fortalecendo amizades e mantendo viva a cultura sertaneja."
       ],
       // Relatos/entrevistas feitos pela equipe.
       // IMPORTANTE (LGPD): só publique com a autorização de uso de imagem e voz assinada.
@@ -302,42 +330,48 @@ var CONTEUDO = {
     },
     musica: {
       texto: [
-        "[TEXTO DA EQUIPE: o aboio, o forró e as músicas ligadas à vaquejada; se possível, um trecho de aboio ou verso registrado pela equipe. Sugestão: 2 a 3 parágrafos]"
+        "A música é uma parte importante do ambiente da vaquejada. O aboio, tradicional canto utilizado pelos vaqueiros para conduzir o gado, representa uma das expressões mais antigas da cultura sertaneja.",
+        "Nos eventos de vaquejada, o forró e outros ritmos nordestinos também marcam presença, criando um ambiente de confraternização e alegria. A música aproxima as pessoas e transforma os encontros em momentos de celebração da cultura regional."
       ],
       foto: {
         arquivo: "img/musica-aboio.jpg",
-        autorizada: false,   // true = foto pronta e autorizada; false = mostra o quadro "Foto da equipe"
-        descricao: "[FOTO DA EQUIPE: aboiador, sanfoneiro ou trio de forró em um evento]",
-        alt: "[TEXTO DA EQUIPE: descrição da foto para leitores de tela]",
-        legenda: "[TEXTO DA EQUIPE: legenda curta]",
-        credito: "[TEXTO DA EQUIPE: nome do integrante que tirou a foto]"
+        autorizada: true,
+        alt: "Sanfoneiros com camisas amarelas e chapéus de couro reunidos dentro de uma igreja",
+        legenda: "Imagem ilustrativa: Procissão das Sanfonas, em homenagem a Luiz Gonzaga, em Teresina (PI), 2019.",
+        credito: "Kerllenandressa",
+        fonte: "https://commons.wikimedia.org/wiki/File:Prociss%C3%A3o_das_Sanfonas.jpg",
+        licenca: "CC BY-SA 4.0",
+        licencaUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
       }
     },
     comidas: {
       texto: [
-        "[TEXTO DA EQUIPE: comidas típicas e o clima de festa nos dias de vaquejada. Sugestão: 2 a 3 parágrafos]"
+        "A experiência de participar de uma vaquejada também envolve conhecer a culinária e os costumes da região. Durante os eventos, barracas e estabelecimentos oferecem comidas e bebidas que fazem parte das tradições nordestinas.",
+        "Além das competições, as festas reúnem famílias, amigos e visitantes em momentos de lazer e confraternização. Essa movimentação também contribui para o comércio local, a geração de oportunidades e o fortalecimento do turismo em Lagarto."
       ],
       foto: {
         arquivo: "img/comidas-festa.jpg",
-        autorizada: false,   // true = foto pronta e autorizada; false = mostra o quadro "Foto da equipe"
-        descricao: "[FOTO DA EQUIPE: barraca de comidas típicas ou prato servido no parque]",
-        alt: "[TEXTO DA EQUIPE: descrição da foto para leitores de tela]",
-        legenda: "[TEXTO DA EQUIPE: legenda curta]",
-        credito: "[TEXTO DA EQUIPE: nome do integrante que tirou a foto]"
+        autorizada: true,
+        alt: "Pratos de arrumadinho com feijão, charque desfiada, farofa e vinagrete sobre uma mesa",
+        legenda: "Imagem ilustrativa: arrumadinho, prato típico nordestino, em Arcoverde (PE), 2025.",
+        credito: "Raquel de Sousa dos Santos",
+        fonte: "https://commons.wikimedia.org/wiki/File:Arrumadinho_-_comida_t%C3%ADpica_-_Arcoverde_Pernambuco_junho_de_2025.jpg",
+        licenca: "CC BY-SA 4.0",
+        licencaUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
       }
     },
-    galeriaIntro: "[TEXTO DA EQUIPE: uma frase apresentando a galeria]",
+    galeriaIntro: "Registros que mostram a força da vaquejada em Lagarto: seus competidores, cavalos, parques, tradições e momentos de confraternização.",
     // Galeria: adicione ou remova itens à vontade (img/galeria-10.jpg etc.)
     galeria: [
-      { arquivo: "img/galeria-01.jpg", autorizada: false, descricao: "[FOTO DA EQUIPE: vaqueiros se preparando antes da corrida]", alt: "[TEXTO DA EQUIPE: descrição da foto]", legenda: "[TEXTO DA EQUIPE: legenda]", credito: "[TEXTO DA EQUIPE: autor da foto]" },
-      { arquivo: "img/galeria-02.jpg", autorizada: false, descricao: "[FOTO DA EQUIPE: detalhe do gibão ou do chapéu de couro]", alt: "[TEXTO DA EQUIPE: descrição da foto]", legenda: "[TEXTO DA EQUIPE: legenda]", credito: "[TEXTO DA EQUIPE: autor da foto]" },
-      { arquivo: "img/galeria-03.jpg", autorizada: false, descricao: "[FOTO DA EQUIPE: cavalos no curral ou sendo selados]", alt: "[TEXTO DA EQUIPE: descrição da foto]", legenda: "[TEXTO DA EQUIPE: legenda]", credito: "[TEXTO DA EQUIPE: autor da foto]" },
-      { arquivo: "img/galeria-04.jpg", autorizada: false, descricao: "[FOTO DA EQUIPE: público na arquibancada]", alt: "[TEXTO DA EQUIPE: descrição da foto]", legenda: "[TEXTO DA EQUIPE: legenda]", credito: "[TEXTO DA EQUIPE: autor da foto]" },
-      { arquivo: "img/galeria-05.jpg", autorizada: false, descricao: "[FOTO DA EQUIPE: a corrida vista de perto]", alt: "[TEXTO DA EQUIPE: descrição da foto]", legenda: "[TEXTO DA EQUIPE: legenda]", credito: "[TEXTO DA EQUIPE: autor da foto]" },
-      { arquivo: "img/galeria-06.jpg", autorizada: false, descricao: "[FOTO DA EQUIPE: família acompanhando o evento]", alt: "[TEXTO DA EQUIPE: descrição da foto]", legenda: "[TEXTO DA EQUIPE: legenda]", credito: "[TEXTO DA EQUIPE: autor da foto]" },
-      { arquivo: "img/galeria-07.jpg", autorizada: false, descricao: "[FOTO DA EQUIPE: forró ou show à noite]", alt: "[TEXTO DA EQUIPE: descrição da foto]", legenda: "[TEXTO DA EQUIPE: legenda]", credito: "[TEXTO DA EQUIPE: autor da foto]" },
-      { arquivo: "img/galeria-08.jpg", autorizada: false, descricao: "[FOTO DA EQUIPE: premiação ou troféus]", alt: "[TEXTO DA EQUIPE: descrição da foto]", legenda: "[TEXTO DA EQUIPE: legenda]", credito: "[TEXTO DA EQUIPE: autor da foto]" },
-      { arquivo: "img/galeria-09.jpg", autorizada: false, descricao: "[FOTO DA EQUIPE: a equipe no parque de vaquejada]", alt: "[TEXTO DA EQUIPE: descrição da foto]", legenda: "[TEXTO DA EQUIPE: legenda]", credito: "[TEXTO DA EQUIPE: autor da foto]" }
+      { arquivo: "img/galeria-01.jpg", autorizada: true, alt: "Parque de vaquejada com pista de areia cercada por grades azuis e arquibancada ao fundo", legenda: "Imagem ilustrativa: Parque de Vaquejada João Lima Feitosa, em Pedra Mole (SE), 2023.", credito: "Rangel", fonte: "https://commons.wikimedia.org/wiki/File:Pedra_Mole_Sergipe_-_Parque_de_Vaquejada_Jo%C3%A3o_Lima_Feitosa_(53006016948).jpg", licenca: "CC BY 2.0", licencaUrl: "https://creativecommons.org/licenses/by/2.0/" },
+      { arquivo: "img/galeria-02.jpg", autorizada: true, alt: "Construção do parque de vaquejada em meio ao mato, com cercas de madeira e céu azul", legenda: "Imagem ilustrativa: Parque de Vaquejada Benjamin Souza Filho, em Paratinga (BA), 2017.", credito: "Fronteira", fonte: "https://commons.wikimedia.org/wiki/File:Parque_de_Vaquejada_Benjamin_Souza_Filho_(1),_Paratinga,_janeiro_de_2017.jpg", licenca: "CC BY-SA 4.0", licencaUrl: "https://creativecommons.org/licenses/by-sa/4.0/" },
+      { arquivo: "img/galeria-03.jpg", autorizada: true, alt: "Pista de areia de um parque de vaquejada vista de frente, com cercas verdes e brancas", legenda: "Imagem ilustrativa: Parque Tomaz Barreto de Oliveira, 2015.", credito: "Therfcll", fonte: "https://commons.wikimedia.org/wiki/File:Vaqueiro.jpg", licenca: "CC BY-SA 4.0", licencaUrl: "https://creativecommons.org/licenses/by-sa/4.0/" },
+      { arquivo: "img/galeria-04.jpg", autorizada: true, alt: "Vaqueiro vestido com gibão e chapéu de couro em meio a outras pessoas num evento ao ar livre", legenda: "Imagem ilustrativa: Missa do Vaqueiro em Serrita (PE), 2014.", credito: "Fábio Geber", fonte: "https://commons.wikimedia.org/wiki/File:Vaqueiro_homem_forte.jpg", licenca: "CC BY-SA 4.0", licencaUrl: "https://creativecommons.org/licenses/by-sa/4.0/" },
+      { arquivo: "img/galeria-05.jpg", autorizada: true, alt: "Gibão de vaqueiro em couro marrom exposto num manequim", legenda: "Imagem ilustrativa: gibão de vaqueiro na Casa da Dona Carlotinha, no Piauí, 2021.", credito: "Moacir Ximenes", fonte: "https://commons.wikimedia.org/wiki/File:Casa_da_Dona_Carlotinha_(Gib%C3%A3o_de_vaqueiro_no_Piau%C3%AD).jpg", licenca: "CC BY-SA 4.0", licencaUrl: "https://creativecommons.org/licenses/by-sa/4.0/" },
+      { arquivo: "img/galeria-06.jpg", autorizada: true, alt: "Painel de azulejos com um vaqueiro a cavalo diante de uma praça com casarão histórico", legenda: "Imagem ilustrativa: monumento ao vaqueiro na Praça Bona Primo, em Campo Maior (PI), 2014.", credito: "Almanaque Lusofonista", fonte: "https://commons.wikimedia.org/wiki/File:Vaqueiro_da_Bona_Primo.JPG", licenca: "CC BY-SA 3.0", licencaUrl: "https://creativecommons.org/licenses/by-sa/3.0/" },
+      { arquivo: "img/galeria-07.jpg", autorizada: true, alt: "Dançarinos do Grupo Folclórico Parafusos girando com saias brancas rodadas", legenda: "Grupo Folclórico Parafusos, de Lagarto, no Encontro Cultural de Laranjeiras (SE), 2004.", credito: "Maria Eugenia Tita", fonte: "https://commons.wikimedia.org/wiki/File:Grupo_Folcl%C3%B3rico_Parafusos_-_6461_010.jpg", licenca: "CC BY 4.0", licencaUrl: "https://creativecommons.org/licenses/by/4.0/" },
+      { arquivo: "img/galeria-08.jpg", autorizada: true, alt: "Estrada de terra ao lado de cercas brancas, com a serra ao fundo", legenda: "Serra da Picada, em Lagarto (SE), 2008.", credito: "Ozéas Péricles", fonte: "https://commons.wikimedia.org/wiki/File:Serra_da_Picada_-_Lagarto-SE_-_panoramio.jpg", licenca: "CC BY-SA 3.0", licencaUrl: "https://creativecommons.org/licenses/by-sa/3.0/" },
+      { arquivo: "img/galeria-09.jpg", autorizada: true, alt: "Panela com baião de dois feito com arroz, feijão, queijo coalho e coentro", legenda: "Imagem ilustrativa: baião de dois, prato típico do Nordeste, 2025.", credito: "Receitasdazaza", fonte: "https://commons.wikimedia.org/wiki/File:Bai%C3%A3o_de_dois_-_Receitas_da_Zaz%C3%A1.jpg", licenca: "CC BY-SA 4.0", licencaUrl: "https://creativecommons.org/licenses/by-sa/4.0/" }
     ]
   },
 
@@ -345,29 +379,31 @@ var CONTEUDO = {
      PÁGINA: AJUDA AO VISITANTE (visitante.html)
      ================================================================== */
   visitante: {
-    introducao: "[TEXTO DA EQUIPE: uma ou duas frases apresentando esta página]",
+    introducao: "Está planejando conhecer a vaquejada em Lagarto? Confira algumas informações sobre os principais parques, localização e dicas para aproveitar os eventos.",
     ondeFica: {
       texto: [
-        "[TEXTO DA EQUIPE: onde fica o parque de vaquejada em Lagarto e uma breve descrição do local]"
+        "Lagarto, localizada no interior de Sergipe, possui importantes espaços dedicados à vaquejada. Entre eles estão o Parque de Eventos Zezé Rocha, localizado na região urbana da cidade, e o Parque das Palmeiras, situado no Povoado Brejo. Ambos estão ligados à tradição e à realização de eventos do universo equestre."
       ],
       // Endereço mostrado na página
-      endereco: "[TEXTO DA EQUIPE: nome do parque e endereço completo]",
+      endereco: "Parque de Eventos Zezé Rocha — Rua São José, 45, Cidade Nova, Lagarto-SE.",
       // O que é pesquisado no mapa do Google. Troque pelo nome do parque + "Lagarto - SE"
       // ou pelo endereço completo (ex.: "Nome do Parque, Lagarto - SE").
-      buscaMapa: "Lagarto - SE",
+      buscaMapa: "Parque de Eventos Zezé Rocha, Lagarto - SE",
       comoChegar: [
-        "[TEXTO DA EQUIPE: como chegar de carro, ônibus ou mototáxi, saindo de Aracaju e do centro de Lagarto]"
+        "Para quem sai de Aracaju, o acesso a Lagarto pode ser feito pelas rodovias estaduais que ligam a capital ao município. Ao chegar à cidade, utilize o endereço do parque escolhido no GPS para encontrar a entrada correta. Também é possível utilizar transporte coletivo, táxis ou mototáxis, conforme a disponibilidade."
       ],
       epoca: [
         "[TEXTO DA EQUIPE: época em que acontecem os principais eventos e onde acompanhar a programação]"
       ],
       foto: {
         arquivo: "img/visitante-parque.jpg",
-        autorizada: false,   // true = foto pronta e autorizada; false = mostra o quadro "Foto da equipe"
-        descricao: "[FOTO DA EQUIPE: entrada ou fachada do parque de vaquejada]",
-        alt: "[TEXTO DA EQUIPE: descrição da foto para leitores de tela]",
-        legenda: "[TEXTO DA EQUIPE: legenda curta]",
-        credito: "[TEXTO DA EQUIPE: nome do integrante que tirou a foto]"
+        autorizada: true,
+        alt: "Rodovia asfaltada entre cercas e pastos, com morros verdes ao fundo",
+        legenda: "Rodovia SE-216, na Serra da Picada, caminho entre Simão Dias e Lagarto (SE), 2008.",
+        credito: "Ozéas Péricles",
+        fonte: "https://commons.wikimedia.org/wiki/File:Serra_da_Picada_Rodovia_SE-216_(Sim%C3%A3o_Dias_Lagarto)_-_panoramio.jpg",
+        licenca: "CC BY-SA 3.0",
+        licencaUrl: "https://creativecommons.org/licenses/by-sa/3.0/"
       }
     },
     // Uma dica por item
@@ -440,7 +476,8 @@ var CONTEUDO = {
         id: "imagem-voz",
         titulo: "Autorização de uso de imagem e voz",
         texto: [
-          "Todas as fotos, relatos e gravações de pessoas publicados neste site foram feitos pela equipe, com a autorização de uso de imagem e voz assinada por cada pessoa entrevistada ou fotografada (ou por seu responsável legal, no caso de menores de 18 anos).",
+          "Os relatos, as gravações e as fotos produzidos pela equipe só são publicados com a autorização de uso de imagem e voz assinada por cada pessoa entrevistada ou fotografada (ou por seu responsável legal, no caso de menores de 18 anos).",
+          "As demais fotografias do site foram obtidas no Wikimedia Commons, publicadas por seus autores sob licenças livres (Creative Commons ou domínio público). Elas são usadas conforme essas licenças, com o nome do autor, a licença e o link da fonte indicados em cada imagem e na lista de créditos da página Quem somos. Fotos que não foram feitas em Lagarto estão identificadas como imagens ilustrativas. [REVISAR PELA EQUIPE]",
           "A autorização informa a finalidade (trabalho acadêmico e divulgação cultural neste site), é gratuita e pode ser revogada a qualquer momento. Se você aparece em alguma foto ou relato e deseja que o conteúdo seja retirado, fale com a equipe e ele será removido.",
           "Pessoas que aparecem ao fundo de fotos em locais públicos e que não autorizaram o uso terão o rosto desfocado ou a foto não será publicada. [REVISAR PELA EQUIPE: confirme se todas as autorizações foram assinadas e onde estão guardadas.]",
           "[TEXTO DA EQUIPE: explique como as imagens de terceiros foram autorizadas — como o termo de autorização foi apresentado às pessoas (papel ou formulário on-line), o que ele dizia, quem assinou (e os responsáveis, no caso de menores), quantas autorizações foram colhidas e onde ficam guardadas. Sugestão: 1 a 2 parágrafos]"
