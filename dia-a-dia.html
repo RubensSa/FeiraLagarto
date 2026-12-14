@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vaquejada no dia a dia — Vaquejada em Lagarto-SE</title>
+  <meta name="description" content="Vaqueiros e famílias, aboio, forró, comidas e a galeria de fotos da equipe.">
+  <meta name="theme-color" content="#2b1a0f">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23e8892b'/%3E%3Cpath d='M10 30c6-2 10 0 14 4l-2 3c-4-3-7-4-12-3zM54 30c-6-2-10 0-14 4l2 3c4-3 7-4 12-3zM22 34c3-4 17-4 20 0l-3 14c-1 4-13 4-14 0z' fill='%232b1a0f'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&family=Rye&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="conteudo/conteudo.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body data-pagina="dia-a-dia">
+  <a class="pular-conteudo" href="#conteudo">Pular para o conteúdo</a>
+  <header class="cabecalho" id="cabecalho"></header>
+  <noscript><p>Este site precisa do JavaScript ativado para mostrar os textos e as fotos.</p></noscript>
+
+  <main id="conteudo" tabindex="-1">
+    <header class="pagina-topo">
+      <div class="container">
+        <span class="chapeu">Sergipanidade no cotidiano</span>
+        <h1>Vaquejada no dia a dia</h1>
+        <p class="intro" data-texto="diaADia.introducao"></p>
+        <nav class="nesta-pagina" id="nesta-pagina" aria-label="Seções desta página"></nav>
+      </div>
+    </header>
+    <div class="divisoria" aria-hidden="true"></div>
+
+    <section class="secao" id="vaqueiros" aria-labelledby="titulo-vaqueiros">
+      <div class="container">
+        <h2 class="secao-titulo" id="titulo-vaqueiros">Vaqueiros e famílias</h2>
+        <div class="texto-corrido" data-texto="diaADia.vaqueiros.texto"></div>
+        <h3 class="subtitulo-secao">Relatos colhidos pela equipe</h3>
+        <div class="lista-relatos" id="lista-relatos"></div>
+      </div>
+    </section>
+
+    <section class="secao" id="musica" aria-labelledby="titulo-musica">
+      <div class="container duas-colunas">
+        <div class="texto-corrido">
+          <h2 class="secao-titulo" id="titulo-musica">Aboio, forró e música</h2>
+          <div data-texto="diaADia.musica.texto"></div>
+        </div>
+        <div data-foto="diaADia.musica.foto"></div>
+      </div>
+    </section>
+
+    <section class="secao" id="comidas" aria-labelledby="titulo-comidas">
+      <div class="container duas-colunas invertida">
+        <div class="texto-corrido">
+          <h2 class="secao-titulo" id="titulo-comidas">Comidas e festa</h2>
+          <div data-texto="diaADia.comidas.texto"></div>
+        </div>
+        <div data-foto="diaADia.comidas.foto"></div>
+      </div>
+    </section>
+
+    <section class="secao" id="galeria" aria-labelledby="titulo-galeria">
+      <div class="container">
+        <h2 class="secao-titulo" id="titulo-galeria">Galeria de fotos da equipe</h2>
+        <p data-texto="diaADia.galeriaIntro"></p>
+        <p class="sr-only">Clique ou pressione Enter em uma foto para ampliar. Use as setas do teclado para navegar e Esc para fechar.</p>
+        <ul class="galeria" id="lista-galeria"></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape" id="rodape"></footer>
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ajuda ao visitante — Vaquejada em Lagarto-SE</title>
+  <meta name="description" content="Onde fica o parque, como chegar, época dos eventos, dicas e mapa.">
+  <meta name="theme-color" content="#2b1a0f">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23e8892b'/%3E%3Cpath d='M10 30c6-2 10 0 14 4l-2 3c-4-3-7-4-12-3zM54 30c-6-2-10 0-14 4l2 3c4-3 7-4 12-3zM22 34c3-4 17-4 20 0l-3 14c-1 4-13 4-14 0z' fill='%232b1a0f'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&family=Rye&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="conteudo/conteudo.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body data-pagina="visitante">
+  <a class="pular-conteudo" href="#conteudo">Pular para o conteúdo</a>
+  <header class="cabecalho" id="cabecalho"></header>
+  <noscript><p>Este site precisa do JavaScript ativado para mostrar os textos e as fotos.</p></noscript>
+
+  <main id="conteudo" tabindex="-1">
+    <header class="pagina-topo">
+      <div class="container">
+        <span class="chapeu">Onde encontrar</span>
+        <h1>Ajuda ao visitante</h1>
+        <p class="intro" data-texto="visitante.introducao"></p>
+        <nav class="nesta-pagina" id="nesta-pagina" aria-label="Seções desta página"></nav>
+      </div>
+    </header>
+    <div class="divisoria" aria-hidden="true"></div>
+
+    <section class="secao" id="onde-fica" aria-labelledby="titulo-onde-fica">
+      <div class="container duas-colunas">
+        <div class="texto-corrido">
+          <h2 class="secao-titulo" id="titulo-onde-fica">Onde fica e como chegar</h2>
+          <div data-texto="visitante.ondeFica.texto"></div>
+          <div class="endereco">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" fill="currentColor"/></svg>
+            <div>
+              <p><strong>Endereço</strong></p>
+              <p data-texto="visitante.ondeFica.endereco"></p>
+            </div>
+          </div>
+          <h3 class="subtitulo-secao">Como chegar</h3>
+          <div data-texto="visitante.ondeFica.comoChegar"></div>
+          <h3 class="subtitulo-secao">Época dos eventos</h3>
+          <div data-texto="visitante.ondeFica.epoca"></div>
+        </div>
+        <div data-foto="visitante.ondeFica.foto"></div>
+      </div>
+    </section>
+
+    <section class="secao" id="dicas" aria-labelledby="titulo-dicas">
+      <div class="container">
+        <h2 class="secao-titulo" id="titulo-dicas">Dicas para quem vai pela primeira vez</h2>
+        <ul class="lista-dicas" data-lista="visitante.dicas"></ul>
+      </div>
+    </section>
+
+    <section class="secao" id="mapa" aria-labelledby="titulo-mapa">
+      <div class="container">
+        <h2 class="secao-titulo" id="titulo-mapa">Mapa</h2>
+        <div class="mapa-caixa" id="mapa-caixa"></div>
+        <p style="margin-top: 1rem"><a id="mapa-link" href="https://www.google.com/maps" target="_blank" rel="noopener">Abrir no Google Maps (nova aba)</a></p>
+      </div>
+    </section>
+
+    <section class="secao" id="contato" aria-labelledby="titulo-contato">
+      <div class="container">
+        <h2 class="secao-titulo" id="titulo-contato">Fale com a equipe</h2>
+        <p class="texto-corrido" data-texto="visitante.contatoIntro"></p>
+
+        <!--
+          FORMULÁRIO DE CONTATO
+          Por padrão ele NÃO envia para lugar nenhum (é só demonstração).
+          Para ligar ao Formspree (ou serviço parecido):
+            1. Crie o formulário em https://formspree.io e copie o endereço gerado.
+            2. Acrescente nesta tag <form>: action="https://formspree.io/f/SEU-CODIGO" method="POST"
+            3. Em js/main.js, na função montarFormulario, troque ENVIO_ATIVO para true.
+            4. Atualize o texto da LGPD em conteudo/conteudo.js (seção "dados").
+        -->
+        <form class="formulario" id="form-contato" novalidate>
+          <div class="campo">
+            <label for="nome">Nome <span class="obrigatorio" aria-hidden="true">*</span></label>
+            <input type="text" id="nome" name="nome" autocomplete="name" required>
+          </div>
+          <div class="campo">
+            <label for="email">E-mail <span class="obrigatorio" aria-hidden="true">*</span></label>
+            <input type="email" id="email" name="email" autocomplete="email" required>
+          </div>
+          <div class="campo">
+            <label for="mensagem">Mensagem <span class="obrigatorio" aria-hidden="true">*</span></label>
+            <textarea id="mensagem" name="mensagem" required></textarea>
+          </div>
+          <div class="campo-consentimento">
+            <input type="checkbox" id="consentimento" name="consentimento" required>
+            <label for="consentimento">Li a <a href="lgpd.html">Política de Privacidade</a> e autorizo o uso do meu nome e e-mail apenas para que a equipe responda a esta mensagem, conforme a LGPD (Lei nº 13.709/2018). <span class="obrigatorio" aria-hidden="true">*</span></label>
+          </div>
+          <p style="font-size: 0.9rem; margin: 0">Campos com <span class="obrigatorio">*</span> são obrigatórios.</p>
+          <div><button type="submit" class="botao">Enviar mensagem</button></div>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape" id="rodape"></footer>
+</body>
+</html>

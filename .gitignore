@@ -1,0 +1,10 @@
+# Documentos do trabalho (não publicar no site)
+*.pdf
+*.docx
+
+# Arquivos do sistema/editor
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.claude/
