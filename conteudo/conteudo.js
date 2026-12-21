@@ -46,7 +46,7 @@ var CONTEUDO = {
      DADOS GERAIS (aparecem no rodapé e no topo de todas as páginas)
      ------------------------------------------------------------------ */
   site: {
-    nome: "Feira de Lagarto",
+    nome: "Feira do Jenipapo",
     subtitulo: "a Sergipanidade no nosso dia a dia",
     disciplina: "Gerência de Projetos",
     instituicao: "IFS — Instituto Federal de Sergipe",
@@ -75,21 +75,21 @@ var CONTEUDO = {
      ================================================================== */
   inicio: {
     hero: {
-      titulo: "Feira de Lagarto",
+      titulo: "Feira do Jenipapo",
       subtitulo: "a Sergipanidade no nosso dia a dia",
-      chamada: "Entre toldos coloridos, cheiro de fruta madura e o vaivém de feirantes e fregueses, Lagarto se encontra toda semana. Venha conhecer a feira que mostra o jeito sergipano de viver no dia a dia.",
+      chamada: "Entre toldos coloridos, cheiro de fruta madura e o vaivém de feirantes e fregueses, o Povoado Jenipapo, em Lagarto, se encontra todo domingo. Venha conhecer a feira que mostra o jeito sergipano de viver no dia a dia.",
       foto: {
         arquivo: "img/home-hero.jpg",
         autorizada: true,
-        alt: "Corredor da feira de Lagarto coberto por lonas, com bancas de verduras e frutas e fregueses circulando",
+        alt: "Corredor da Feira do Jenipapo coberto por lonas, com bancas de verduras e frutas e fregueses circulando",
         legenda: "",
         credito: CREDITO_FOTOS
       }
     },
     resumo: {
       texto: [
-        "Toda semana, Lagarto se encontra na feira. Entre toldos coloridos, caixotes empilhados e plaquinhas de preço escritas à mão, feirantes e fregueses repetem um ritual que atravessa gerações: escolher a fruta no tato, pedir um pedaço para provar, pechinchar e sair com as sacolas cheias e a conversa em dia.",
-        "A Feira de Lagarto é muito mais do que um lugar de compra e venda. É ali que a cidade mostra o que produz no campo, o que leva para a mesa e o jeito sergipano de se relacionar: falando alto, chamando o freguês pelo nome e tratando o peixe e a carne na frente de quem compra.",
+        "Todo domingo, o Povoado Jenipapo, em Lagarto, se encontra na feira. Entre toldos coloridos, caixotes empilhados e plaquinhas de preço escritas à mão, feirantes e fregueses repetem um ritual que atravessa gerações: escolher a fruta no tato, pedir um pedaço para provar, pechinchar e sair com as sacolas cheias e a conversa em dia.",
+        "A Feira do Jenipapo é muito mais do que um lugar de compra e venda. É ali que o interior de Lagarto mostra o que produz no campo, o que leva para a mesa e o jeito sergipano de se relacionar: falando alto, chamando o freguês pelo nome e tratando o peixe e a carne na frente de quem compra.",
         "Este site nasceu da pergunta proposta pela disciplina: o que é autenticamente regional no nosso cotidiano? Para nós, a resposta estava nos corredores da feira. Convidamos você a percorrê-los com a gente."
       ],
       foto: {
@@ -115,14 +115,14 @@ var CONTEUDO = {
      PÁGINA: QUEM SOMOS (quem-somos.html)
      ================================================================== */
   quemSomos: {
-    introducao: "Este site foi criado por Pedro, estudante do Instituto Federal de Sergipe, como projeto da disciplina de Gerência de Projetos. O objetivo é mostrar, a partir da Feira de Lagarto, como a Sergipanidade está presente no nosso dia a dia.",
+    introducao: "Este site foi criado por Pedro, estudante do Instituto Federal de Sergipe, como projeto da disciplina de Gerência de Projetos. O objetivo é mostrar, a partir da Feira do Jenipapo, em Lagarto, como a Sergipanidade está presente no nosso dia a dia.",
     origem: {
       sergipanidade: [
         "A Sergipanidade pode ser entendida como o conjunto de características culturais, históricas, gastronômicas e linguísticas que fazem o povo sergipano se sentir parte do seu território. Ela foi reconhecida oficialmente pela Lei estadual nº 8.601/2019, que instituiu o 24 de outubro como o Dia da Sergipanidade."
       ],
       porQueFeira: [
         "Segundo Manuel Castells, identidade é um processo de construção de significado a partir de atributos culturais que se destacam sobre outras fontes de sentido. Pensando nisso, buscamos um espaço em que esses atributos aparecem de forma espontânea, sem palco nem roteiro, e chegamos à feira livre.",
-        "Escolhemos a Feira de Lagarto porque ela faz parte da rotina de praticamente toda família lagartense e da região. Ela reúne o agricultor, o pescador, o comerciante e o freguês, e guarda sabores, palavras e costumes que dificilmente se encontram em um supermercado."
+        "Escolhemos a Feira do Jenipapo porque ela faz parte da rotina das famílias do povoado e das comunidades vizinhas, no interior de Lagarto. Ela reúne o agricultor, o pescador, o comerciante e o freguês, e guarda sabores, palavras e costumes que dificilmente se encontram em um supermercado."
       ]
     }
   },
@@ -163,6 +163,10 @@ var CONTEUDO = {
       url: "https://ri.ufs.br/bitstream/riufs/16961/2/GentrificationFeiraLagartoCovid19.pdf"
     },
     {
+      texto: "LAGARTO (SE). Prefeitura Municipal. Prefeito Sérgio visita feira livre do povoado Jenipapo para ações de revitalização. Lagarto, 6 jan. 2025. Acesso em: 21 dez. 2026.",
+      url: "https://www.lagarto.se.gov.br/noticias/prefeito-s%C3%A9rgio-visita-feira-livre-do-povoado-jenipapo-para-a%C3%A7%C3%B5es-de-revitaliza%C3%A7%C3%A3o"
+    },
+    {
       texto: "FEIRA livre povoado Jenipapo Lagarto Sergipe. [S. l.: s. n.], 2 mar. 2025. 1 vídeo (13 min 36 s). Publicado pelo canal Vida no Campo com Jailson. Acesso em: 21 dez. 2026.",
       url: "https://www.youtube.com/watch?v=XKUEQAGR1ng"
     },
@@ -176,11 +180,11 @@ var CONTEUDO = {
      PÁGINA: A FEIRA (feira.html)
      ================================================================== */
   feira: {
-    introducao: "A feira livre de Lagarto é um dos lugares onde a cidade mais se reconhece. Nesta página você conhece sua história, seus dias, como ela se organiza e por que ela é parte da identidade lagartense.",
+    introducao: "A feira livre do Povoado Jenipapo é um dos lugares onde o interior de Lagarto mais se reconhece. Nesta página você conhece sua história, seus dias, como ela se organiza e por que ela é parte da identidade lagartense.",
     historia: {
       texto: [
-        "A feira livre acompanha a história de Lagarto, uma das vilas mais antigas de Sergipe. Desde cedo, a cidade se firmou como ponto de encontro do Centro-Sul do estado, recebendo produtores dos povoados e de municípios vizinhos que vinham vender sua colheita e abastecer a casa.",
-        "Com o crescimento da cidade, a feira ganhou mercados cobertos, como o Mercado das Verduras, o Mercado da Banana e o mercado de carnes, mas manteve as bancas ao ar livre sob lonas e toldos. Essa mistura de estrutura nova e tradição antiga é uma das marcas da feira até hoje. O Mercado Municipal Rosendo Ribeiro, construído em 1964, tornou-se um dos símbolos dessa história, e em 2017 a feira ganhou o Mercado José Corrêa Sobrinho, ampliando a estrutura coberta para feirantes e fregueses."
+        "A feira livre do Povoado Jenipapo faz parte da vida do interior de Lagarto, uma das vilas mais antigas de Sergipe. Ela aproxima de quem vive no povoado e nas comunidades vizinhas o que a roça produz e o que a casa precisa para a semana.",
+        "A feira se organiza em torno do mercado público do povoado, onde ficam o mercado de carnes e o Mercado do Frango, e se espalha pelo entorno com bancas ao ar livre, sob lonas e toldos. Em janeiro de 2025, a Prefeitura de Lagarto visitou a feira e anunciou ações de revitalização do mercado, dentro de um plano de melhoria das feiras livres do município."
       ],
       foto: {
         arquivo: "img/home-hero.jpg",
@@ -192,7 +196,7 @@ var CONTEUDO = {
     },
     dias: {
       texto: [
-        "A feira de Lagarto acontece em mais de um dia da semana, com movimento aos domingos, segundas, quintas e sábados. Cada dia tem seu ritmo: há dias de feira grande, com corredores lotados e gente vinda dos povoados, e dias mais tranquilos, bons para comprar com calma.",
+        "A Feira do Jenipapo acontece aos domingos, pela manhã. É o dia em que o povoado se movimenta, com produtores, feirantes e fregueses do Jenipapo e das comunidades vizinhas enchendo os corredores.",
         "O movimento começa cedo. Quem quer o melhor peixe, a carne mais fresca e as verduras recém-chegadas da roça costuma chegar nas primeiras horas da manhã."
       ],
       foto: {
@@ -207,7 +211,7 @@ var CONTEUDO = {
       texto: [
         "A feira se organiza em setores. No hortifrúti, bancas cobertas de lona azul exibem cenoura, chuchu, pepino, abobrinha, folhas, frutas e raízes, quase sempre em caixotes e com o preço escrito em papelão.",
         "Nos corredores de secos ficam o camarão seco, o peixe salgado, os queijos, as castanhas e os grãos vendidos a granel. O setor de carnes reúne o mercado coberto, com suas paredes de cobogó, e as bancas ao ar livre, onde os cortes e os miúdos ficam pendurados à vista do freguês.",
-        "Há ainda espaço para utensílios e artigos do campo, como chapéus de couro, cordas, cabrestos, bolsas e espelhos. São produtos que lembram que Lagarto continua ligada à vida rural, mesmo sendo a maior cidade do interior sergipano."
+        "Há ainda espaço para utensílios e artigos do campo, como chapéus de couro, cordas, cabrestos, bolsas e espelhos. São produtos que lembram a ligação do Jenipapo e de Lagarto com a vida rural."
       ],
       // Um card por mercado/setor (foto + nome). "texto" é opcional:
       // pode mudar o "nome", apagar um bloco { ... } ou copiar um para criar outro.
@@ -231,7 +235,7 @@ var CONTEUDO = {
     },
     identidade: {
       texto: [
-        "Em Lagarto, existe até uma palavra para o orgulho local: lagartinidade. A feira é uma das expressões mais fortes desse sentimento, porque nela a identidade não é encenada, é vivida no dia a dia.",
+        "Em Lagarto, existe até uma palavra para o orgulho local: lagartinidade. A Feira do Jenipapo é uma das expressões mais fortes desse sentimento, porque nela a identidade não é encenada, é vivida no dia a dia.",
         "É na feira que se ouve o sotaque, as expressões e as brincadeiras típicas da região, que se aprende com os mais velhos a escolher um inhame ou uma tilápia e que se mantém viva a confiança entre quem vende e quem compra. Por isso, entendemos a feira como um retrato da Sergipanidade no cotidiano."
       ]
     }
@@ -337,29 +341,26 @@ var CONTEUDO = {
      PÁGINA: AJUDA AO VISITANTE / ONDE ENCONTRAR (visitante.html)
      ================================================================== */
   visitante: {
-    introducao: "Quer conhecer a Feira de Lagarto de perto? Aqui você encontra onde ela fica, os dias de funcionamento e algumas dicas para aproveitar a visita como um verdadeiro lagartense.",
+    introducao: "Quer conhecer a Feira do Jenipapo de perto? Aqui você encontra onde ela fica, os dias de funcionamento e algumas dicas para aproveitar a visita como um verdadeiro lagartense.",
     ondeFica: {
       texto: [
-        "A feira acontece no centro de Lagarto, em torno dos mercados municipais, como o Mercado Municipal Rosendo Ribeiro e o Mercado José Corrêa Sobrinho, e se espalha pelas ruas vizinhas com bancas cobertas por lonas e toldos."
+        "A feira acontece no Povoado Jenipapo, no interior do município de Lagarto, em torno do mercado público do povoado, e se espalha pelo entorno com bancas cobertas por lonas e toldos."
       ],
       // Endereço mostrado na página
-      endereco: "Mercado Municipal Rosendo Ribeiro e entorno – Centro, Lagarto – SE, 49400-000",
+      endereco: "Mercado público e entorno – Povoado Jenipapo, Lagarto – SE, 49400-000",
       comoChegar: [
-        "Quem mora em Lagarto chega facilmente a pé, de moto ou de carro, já que a feira fica no centro da cidade. Para quem vem de fora, Lagarto fica a cerca de 78 km de Aracaju e recebe linhas de ônibus intermunicipais e vans da região. Nos dias de feira o trânsito no entorno fica intenso, então o ideal é estacionar nas ruas próximas e seguir a pé. Na dúvida, é só perguntar por “a feira” ou “o mercado”: qualquer lagartense sabe indicar."
+        "Quem mora no Jenipapo e nos povoados vizinhos chega facilmente a pé, de moto ou de carro. Quem vem da sede de Lagarto ou de outras cidades segue até o povoado de carro, moto ou transporte da região; Lagarto fica a cerca de 78 km de Aracaju. No domingo de feira o movimento no entorno do mercado fica intenso, então o ideal é estacionar nas ruas próximas e seguir a pé. Na dúvida, é só perguntar pela feira do Jenipapo: qualquer morador sabe indicar."
       ]
     },
     // O que é pesquisado no mapa do Google (nome do lugar + "Lagarto - SE"
     // ou o endereço completo). Enquanto tiver o marcador, o mapa mostra só "Lagarto - SE".
-    buscaMapa: "Mercado Municipal Rosendo Ribeiro, Lagarto, SE",
+    buscaMapa: "Povoado Jenipapo, Lagarto, SE",
     // Dias e horários da feira: uma linha por item da tabela.
     // Copie ou apague blocos { ... } à vontade. "observacao" pode ficar vazia ("").
     diasHorarios: [
-      { dia: "Domingo", horario: "Pela manhã, a partir das primeiras horas", observacao: "Feira tradicional de fim de semana" },
-      { dia: "Segunda-feira", horario: "Pela manhã, a partir das primeiras horas", observacao: "Início da semana, bom para abastecer a casa" },
-      { dia: "Quinta-feira", horario: "Pela manhã, a partir das primeiras horas", observacao: "Feira do meio da semana" },
-      { dia: "Sábado", horario: "Pela manhã, a partir das primeiras horas", observacao: "Movimento de fim de semana" }
+      { dia: "Domingo", horario: "Pela manhã, a partir das primeiras horas", observacao: "Dia da feira livre do povoado" }
     ],
-    horariosObservacao: "A feira funciona aos domingos, segundas, quintas e sábados, principalmente pela manhã. Para encontrar peixe, carne e verduras mais frescos, chegue cedo: no fim da manhã muitas bancas já começam a desmontar.",
+    horariosObservacao: "A feira funciona aos domingos, principalmente pela manhã. Para encontrar peixe, carne e verduras mais frescos, chegue cedo: no fim da manhã muitas bancas já começam a desmontar.",
     // Uma dica por item: { titulo: "...", texto: "..." }
     dicas: [
       { titulo: "Leve dinheiro trocado", texto: "Nem toda banca aceita cartão ou Pix." },
@@ -368,7 +369,7 @@ var CONTEUDO = {
       { titulo: "Use calçado confortável", texto: "Use calçado fechado ou confortável, porque o chão pode ficar molhado no setor de peixes e carnes." },
       { titulo: "Pergunte e pechinche", texto: "Não tenha vergonha de perguntar e pechinchar: faz parte da feira." }
     ],
-    contatoIntro: "Tem alguma dúvida, sugestão ou história sobre a feira de Lagarto para compartilhar? Envie sua mensagem pelo formulário abaixo."
+    contatoIntro: "Tem alguma dúvida, sugestão ou história sobre a Feira do Jenipapo para compartilhar? Envie sua mensagem pelo formulário abaixo."
   },
 
   /* ==================================================================
@@ -430,7 +431,7 @@ var CONTEUDO = {
         id: "imagem-voz",
         titulo: "Uso de imagem e voz",
         texto: [
-          "As fotos deste site foram tiradas por Pedro Henrique dos Santos Lino na Feira de Lagarto e são usadas com fins exclusivamente educativos. Nesta versão do site não foram realizadas entrevistas: não publicamos nomes, relatos nem gravações de voz de feirantes ou frequentadores.",
+          "As fotos deste site foram tiradas por Pedro Henrique dos Santos Lino na Feira do Jenipapo, em Lagarto, e são usadas com fins exclusivamente educativos. Nesta versão do site não foram realizadas entrevistas: não publicamos nomes, relatos nem gravações de voz de feirantes ou frequentadores.",
           "Se você aparece em alguma imagem e deseja que ela seja retirada, basta enviar um e-mail para " + EMAIL_CONTATO + ". A imagem será removida o mais rápido possível, sem nenhum custo."
         ]
       },

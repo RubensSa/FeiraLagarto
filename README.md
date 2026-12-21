@@ -1,4 +1,4 @@
-# Feira de Lagarto: a Sergipanidade no nosso dia a dia
+# Feira do Jenipapo: a Sergipanidade no nosso dia a dia
 
 Site do trabalho da disciplina **Gerência de Projetos — IFS (2026.2)**.
 

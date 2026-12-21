@@ -697,7 +697,7 @@
   /* ---------- Contador de marcadores (ajuda a equipe a revisar) ---------- */
   function avisarMarcadores() {
     var n = document.querySelectorAll(".marcador, .marcador-inline, .pendente, .foto-placeholder").length;
-    if (n && window.console) console.info("[Feira de Lagarto] Ainda há " + n + " marcadores/placeholders para a equipe preencher nesta página.");
+    if (n && window.console) console.info("[Feira do Jenipapo] Ainda há " + n + " marcadores/placeholders para a equipe preencher nesta página.");
   }
 
   /* ---------- Início ---------- */
