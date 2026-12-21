@@ -578,6 +578,24 @@
     document.addEventListener("cookies:aceito", carregar, { once: true });
   }
 
+  /* ---------- Fale com a equipe: projeto, autoria e e-mail ---------- */
+  function linkEmail() {
+    var e = C.site.emailContato;
+    return '<a href="mailto:' + escapar(e) + '">' + escapar(e) + "</a>";
+  }
+
+  function montarContatoProjeto() {
+    var alvo = document.getElementById("contato-projeto");
+    if (!alvo) return;
+    var s = C.site, autores = (C.equipe || []).map(function (p) { return p.nome; }).join(", ");
+    alvo.innerHTML =
+      "<p>Este site é um projeto acadêmico da disciplina de " + escapar(s.disciplina) +
+      ", do curso de " + escapar(s.curso) + ", do " + escapar(s.instituicao) +
+      " (" + escapar(s.semestre) + "), com orientação da professora " + textoComMarcadores(s.professora) + ".</p>" +
+      "<p><strong>Autoria:</strong> " + escapar(autores) + ".</p>" +
+      "<p><strong>E-mail para contato:</strong> " + linkEmail() + "</p>";
+  }
+
   /* ---------- Formulário de contato (não envia por padrão) ---------- */
   function montarFormulario() {
     var form = document.getElementById("form-contato");
@@ -603,7 +621,7 @@
       }
       if (!ENVIO_ATIVO) {
         e.preventDefault();
-        status.textContent = "Formulário de demonstração: nenhuma mensagem foi enviada e nenhum dado foi guardado.";
+        status.innerHTML = "Formulário de demonstração: nenhuma mensagem foi enviada e nenhum dado foi guardado. Para falar com a equipe, envie um e-mail para " + linkEmail() + ".";
         status.className = "form-status visivel";
         form.reset();
       }
@@ -720,6 +738,7 @@
     montarHorarios();
     montarGaleria();
     montarMapa();
+    montarContatoProjeto();
     montarFormulario();
     montarLgpd();
     montarRodape();
