@@ -223,9 +223,9 @@ Em **vercel.com**, entre com a conta do GitHub, clique em **Add New → Project*
 - [ ] Todas as fotos com `alt`, `legenda` e `credito` preenchidos.
 - [ ] Nomes dos mercados e setores conferidos.
 - [ ] Dias e horários da feira, endereço e `buscaMapa` conferidos.
-- [ ] `COLOQUE_O_EMAIL_AQUI` trocado pelo e-mail real em `EMAIL_CONTATO` (`conteudo.js`).
+- [x] `COLOQUE_O_EMAIL_AQUI` trocado pelo e-mail real em `EMAIL_CONTATO` (`conteudo.js`).
 - [x] Nome da professora preenchido (`site > professora`, em `conteudo.js`).
-- [ ] Site publicado no GitHub Pages e todas as páginas conferidas pelo link público.
+- [x] Site publicado no GitHub Pages e todas as páginas conferidas pelo link público.
 - [ ] Site testado no celular.
 
 Dica: abra o site, aperte **F12** e veja a aba **Console**: ele avisa quantos marcadores ainda faltam em cada página.

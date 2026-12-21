@@ -38,7 +38,7 @@ var CREDITO_FOTOS = "Pedro Henrique dos Santos Lino";
 
 // E-mail de contato: aparece no rodapé, na LGPD e onde mais for citado.
 // Troque aqui uma vez só.
-var EMAIL_CONTATO = "COLOQUE_O_EMAIL_AQUI";
+var EMAIL_CONTATO = "Pedro.Lino079@academico.edu.ifs.br";
 
 var CONTEUDO = {
 
