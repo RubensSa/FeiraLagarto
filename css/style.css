@@ -113,6 +113,8 @@ main:focus { outline: none; }
 .marcador-item { list-style-position: inside; margin-bottom: 0.5rem; }
 .marcador .marcador-inline, .marcador-item .marcador-inline { background: none; padding: 0; }
 .marcador-inline { background: var(--marcador-fundo); color: #3d2e00; padding: 0 0.2em; border-radius: 3px; font-family: var(--fonte-texto); }
+/* Trechos [entre colchetes] dos textos finais que a equipe ainda precisa confirmar */
+.pendente { background: var(--marcador-fundo); color: #3d2e00; padding: 0 0.2em; border-radius: 3px; }
 
 /* ---------- Toldo (faixa listrada com franja ondulada) ---------- */
 .toldo, .cabecalho::after, .divisoria, .rodape::before, .card-padrao {
@@ -497,7 +499,7 @@ main:focus { outline: none; }
 .endereco p { margin: 0; }
 .tabela-rolagem { overflow-x: auto; border: 3px solid var(--azul-noite); border-radius: var(--raio); box-shadow: 6px 6px 0 var(--madeira); background: var(--creme); }
 .tabela-horarios { width: 100%; border-collapse: collapse; }
-@media (max-width: 30rem) { .tabela-horarios th, .tabela-horarios td { padding: 0.6rem 0.5rem; font-size: 0.92rem; overflow-wrap: anywhere; } }
+@media (max-width: 30rem) { .tabela-horarios th, .tabela-horarios td { padding: 0.6rem 0.5rem; font-size: 0.92rem; overflow-wrap: break-word; } }
 .tabela-horarios caption { text-align: left; padding: 0.75rem 1rem; font-weight: 800; color: var(--azul-noite); background: var(--papel); border-bottom: 2px solid var(--azul-noite); }
 .tabela-horarios th, .tabela-horarios td { padding: 0.75rem 1rem; text-align: left; vertical-align: top; border-bottom: 1px solid var(--papel-escuro); }
 .tabela-horarios thead th { background: var(--azul-noite); color: var(--creme); font-weight: 800; border-bottom: 0; }

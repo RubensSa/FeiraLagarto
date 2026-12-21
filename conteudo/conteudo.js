@@ -25,9 +25,20 @@
      Se precisar usar aspas dentro do texto, use “aspas curvas” ou \".
    - NÃO mude os nomes à esquerda dos dois-pontos (ex.: titulo:, texto:).
 
+   - Trechos como [CONFIRMAR ...] ou [E-MAIL DA EQUIPE] aparecem no site
+     com fundo amarelo claro até a equipe trocar pelo texto definitivo.
+
    Dica: depois de salvar, atualize a página no navegador (F5).
    Se a página ficar em branco, provavelmente falta uma vírgula ou aspas.
    ===================================================================== */
+
+// Crédito usado em todas as fotos da feira (aparece como "Foto: ...").
+// Autor das fotos: troque aqui uma vez só.
+var CREDITO_FOTOS = "Pedro Henrique dos Santos Lino";
+
+// E-mail de contato: aparece no rodapé, na LGPD e onde mais for citado.
+// Troque aqui uma vez só.
+var EMAIL_CONTATO = "COLOQUE_O_EMAIL_AQUI";
 
 var CONTEUDO = {
 
@@ -39,12 +50,12 @@ var CONTEUDO = {
     subtitulo: "a Sergipanidade no nosso dia a dia",
     disciplina: "Gerência de Projetos",
     instituicao: "IFS — Instituto Federal de Sergipe",
-    curso: "[TEXTO DA EQUIPE: nome do curso e turma]",
+    curso: "Sistemas de Informação — Gestão de Projetos",
     professora: "[TEXTO DA EQUIPE: nome completo da professora orientadora]",
     semestre: "2026.2",
-    emailContato: "[TEXTO DA EQUIPE: e-mail de contato da equipe]",
+    emailContato: EMAIL_CONTATO,
     // Aviso no fim do rodapé de todas as páginas
-    avisoRodape: "Textos e fotografias produzidos pela equipe. Fotos e nomes de pessoas só são publicados com autorização de uso de imagem e voz."
+    avisoRodape: "Textos produzidos pela equipe. Fotos de Pedro Henrique dos Santos Lino, usadas com fins exclusivamente educativos."
   },
 
   /* ------------------------------------------------------------------
@@ -55,8 +66,7 @@ var CONTEUDO = {
   equipe: [
     {
       nome: "Pedro Henrique dos Santos Lino",
-      funcao: "Estudante do Instituto Federal de Sergipe e responsável pelo projeto: planejamento, pesquisa, organização dos conteúdos e publicação do site.",
-      foto: { arquivo: "img/equipe-01.jpg", alt: "Foto de Pedro Henrique dos Santos Lino", legenda: "", credito: "[TEXTO DA EQUIPE: quem tirou a foto]", autorizada: false }
+      funcao: "Estudante do Instituto Federal de Sergipe e responsável pelo projeto: planejamento, pesquisa, organização dos conteúdos e publicação do site."
     }
   ],
 
@@ -67,35 +77,35 @@ var CONTEUDO = {
     hero: {
       titulo: "Feira de Lagarto",
       subtitulo: "a Sergipanidade no nosso dia a dia",
-      chamada: "[TEXTO DA EQUIPE: frase de chamada convidando o visitante a conhecer a feira de Lagarto. Sugestão: 1 a 2 frases]",
+      chamada: "Entre toldos coloridos, cheiro de fruta madura e o vaivém de feirantes e fregueses, Lagarto se encontra toda semana. Venha conhecer a feira que mostra o jeito sergipano de viver no dia a dia.",
       foto: {
         arquivo: "img/home-hero.jpg",
-        autorizada: false,
-        descricao: "[FOTO DA EQUIPE: vista geral da feira de Lagarto, com bancas, toldos e movimento, de preferência na horizontal]",
-        alt: "[TEXTO DA EQUIPE: descrição da foto para leitores de tela]",
+        autorizada: true,
+        alt: "Corredor da feira de Lagarto coberto por lonas, com bancas de verduras e frutas e fregueses circulando",
         legenda: "",
-        credito: "[TEXTO DA EQUIPE: nome do integrante que tirou a foto]"
+        credito: CREDITO_FOTOS
       }
     },
     resumo: {
       texto: [
-        "[TEXTO DA EQUIPE: apresentação do projeto — o que é, o que o visitante vai encontrar no site e por que a feira foi escolhida. Sugestão: 2 parágrafos]"
+        "Toda semana, Lagarto se encontra na feira. Entre toldos coloridos, caixotes empilhados e plaquinhas de preço escritas à mão, feirantes e fregueses repetem um ritual que atravessa gerações: escolher a fruta no tato, pedir um pedaço para provar, pechinchar e sair com as sacolas cheias e a conversa em dia.",
+        "A Feira de Lagarto é muito mais do que um lugar de compra e venda. É ali que a cidade mostra o que produz no campo, o que leva para a mesa e o jeito sergipano de se relacionar: falando alto, chamando o freguês pelo nome e tratando o peixe e a carne na frente de quem compra.",
+        "Este site nasceu da pergunta proposta pela disciplina: o que é autenticamente regional no nosso cotidiano? Para nós, a resposta estava nos corredores da feira. Convidamos você a percorrê-los com a gente."
       ],
       foto: {
-        arquivo: "img/home-resumo.jpg",
-        autorizada: false,
-        descricao: "[FOTO DA EQUIPE: detalhe de uma banca da feira (produtos arrumados, etiquetas de preço, balança)]",
-        alt: "[TEXTO DA EQUIPE: descrição da foto para leitores de tela]",
-        legenda: "[TEXTO DA EQUIPE: legenda curta]",
-        credito: "[TEXTO DA EQUIPE: nome do integrante que tirou a foto]"
+        arquivo: "img/home-corredor-hortifruti.jpg",
+        autorizada: true,
+        alt: "Bancas de hortifrúti cobertas de lona azul, com cenouras, plaquinha de preço escrita à mão e pessoas passando pelo corredor",
+        legenda: "",
+        credito: CREDITO_FOTOS
       }
     },
     // Frase curta que aparece em cada card de navegação (opcional trocar)
     cards: {
       "quem-somos": "A equipe, a origem do projeto e as referências.",
       "feira": "História, dias de feira, mercados e setores, e a feira como identidade lagartense.",
-      "sabores": "Comidas típicas, produtos da roça, derivados da mandioca e frutas da região.",
-      "gente-da-feira": "Perfis de feirantes e a galeria de fotos.",
+      "sabores": "Comidas feitas na hora, produtos da roça, derivados da mandioca, peixes e carnes.",
+      "gente-da-feira": "Quem faz a feira acontecer e a galeria de fotos.",
       "visitante": "Dias e horários, como chegar, mapa e dicas para a visita.",
       "lgpd": "Como tratamos dados pessoais e o uso de imagem e voz."
     }
@@ -105,23 +115,15 @@ var CONTEUDO = {
      PÁGINA: QUEM SOMOS (quem-somos.html)
      ================================================================== */
   quemSomos: {
-    introducao: "[TEXTO DA EQUIPE: apresentação curta da equipe e do objetivo do projeto. Sugestão: 1 a 2 frases]",
+    introducao: "Este site foi criado por Pedro, estudante do Instituto Federal de Sergipe, como projeto da disciplina de Gerência de Projetos. O objetivo é mostrar, a partir da Feira de Lagarto, como a Sergipanidade está presente no nosso dia a dia.",
     origem: {
       sergipanidade: [
-        "A Sergipanidade representa o conjunto de costumes, tradições, manifestações culturais e características que formam a identidade do povo sergipano. Está presente na música, na culinária, nas festas populares, no modo de falar e nas atividades tradicionais que passam de geração em geração.",
-        "[TEXTO DA EQUIPE: como a Sergipanidade aparece em Lagarto. Sugestão: 1 parágrafo]"
+        "A Sergipanidade pode ser entendida como o conjunto de características culturais, históricas, gastronômicas e linguísticas que fazem o povo sergipano se sentir parte do seu território. Ela foi reconhecida oficialmente pela Lei estadual nº 8.601/2019, que instituiu o 24 de outubro como o Dia da Sergipanidade."
       ],
       porQueFeira: [
-        "[TEXTO DA EQUIPE: por que a feira de Lagarto é Sergipanidade no cotidiano e por que a equipe escolheu esse tema. Sugestão: 2 parágrafos]"
-      ],
-      foto: {
-        arquivo: "img/origem-projeto.jpg",
-        autorizada: false,
-        descricao: "[FOTO DA EQUIPE: a equipe na feira durante a pesquisa ou uma cena do cotidiano da feira]",
-        alt: "[TEXTO DA EQUIPE: descrição da foto para leitores de tela]",
-        legenda: "[TEXTO DA EQUIPE: legenda curta]",
-        credito: "[TEXTO DA EQUIPE: nome do integrante que tirou a foto]"
-      }
+        "Segundo Manuel Castells, identidade é um processo de construção de significado a partir de atributos culturais que se destacam sobre outras fontes de sentido. Pensando nisso, buscamos um espaço em que esses atributos aparecem de forma espontânea, sem palco nem roteiro, e chegamos à feira livre.",
+        "Escolhemos a Feira de Lagarto porque ela faz parte da rotina de praticamente toda família lagartense e da região. Ela reúne o agricultor, o pescador, o comerciante e o freguês, e guarda sabores, palavras e costumes que dificilmente se encontram em um supermercado."
+      ]
     }
   },
 
@@ -161,11 +163,11 @@ var CONTEUDO = {
       url: "https://ri.ufs.br/bitstream/riufs/16961/2/GentrificationFeiraLagartoCovid19.pdf"
     },
     {
-      texto: "[REFERÊNCIA DA EQUIPE: preencher título do vídeo, canal e data no formato ABNT]",
+      texto: "FEIRA livre povoado Jenipapo Lagarto Sergipe. [S. l.: s. n.], 2 mar. 2025. 1 vídeo (13 min 36 s). Publicado pelo canal Vida no Campo com Jailson. Acesso em: 21 dez. 2026.",
       url: "https://www.youtube.com/watch?v=XKUEQAGR1ng"
     },
     {
-      texto: "[REFERÊNCIA DA EQUIPE: preencher título do vídeo, canal e data no formato ABNT]",
+      texto: "FEIRA livre comprando peixes Jenipapo Lagarto Sergipe. [S. l.: s. n.], 6 abr. 2025. 1 vídeo (8 min 26 s). Publicado pelo canal Vida no Campo com Jailson. Acesso em: 21 dez. 2026.",
       url: "https://www.youtube.com/watch?v=iqHW5elBaKs"
     }
   ],
@@ -174,79 +176,64 @@ var CONTEUDO = {
      PÁGINA: A FEIRA (feira.html)
      ================================================================== */
   feira: {
-    introducao: "[TEXTO DA EQUIPE: introdução da página sobre a feira de Lagarto. Sugestão: 1 a 2 frases]",
+    introducao: "A feira livre de Lagarto é um dos lugares onde a cidade mais se reconhece. Nesta página você conhece sua história, seus dias, como ela se organiza e por que ela é parte da identidade lagartense.",
     historia: {
       texto: [
-        "[TEXTO DA EQUIPE: história da feira de Lagarto — origem, onde começou, como cresceu e mudou ao longo do tempo. Sugestão: 3 a 4 parágrafos]"
+        "A feira livre acompanha a história de Lagarto, uma das vilas mais antigas de Sergipe. Desde cedo, a cidade se firmou como ponto de encontro do Centro-Sul do estado, recebendo produtores dos povoados e de municípios vizinhos que vinham vender sua colheita e abastecer a casa.",
+        "Com o crescimento da cidade, a feira ganhou mercados cobertos, como o Mercado das Verduras, o Mercado da Banana e o mercado de carnes, mas manteve as bancas ao ar livre sob lonas e toldos. Essa mistura de estrutura nova e tradição antiga é uma das marcas da feira até hoje. O Mercado Municipal Rosendo Ribeiro, construído em 1964, tornou-se um dos símbolos dessa história, e em 2017 a feira ganhou o Mercado José Corrêa Sobrinho, ampliando a estrutura coberta para feirantes e fregueses."
       ],
       foto: {
-        arquivo: "img/feira-historia.jpg",
-        autorizada: false,
-        descricao: "[FOTO DA EQUIPE: prédio de um dos mercados da feira ou rua tradicional da feira]",
-        alt: "[TEXTO DA EQUIPE: descrição da foto para leitores de tela]",
-        legenda: "[TEXTO DA EQUIPE: legenda curta]",
-        credito: "[TEXTO DA EQUIPE: nome do integrante que tirou a foto]"
+        arquivo: "img/feira-entrada-mercado-frango.jpg",
+        autorizada: true,
+        alt: "Entrada do mercado do frango, com bancas de frutas e toldos coloridos ao lado",
+        legenda: "",
+        credito: CREDITO_FOTOS
       }
     },
     dias: {
       texto: [
-        "[TEXTO DA EQUIPE: como são os dias de feira — quando acontece, como a cidade se movimenta, a montagem das bancas, quem vem da zona rural e de outras cidades. Sugestão: 2 a 3 parágrafos]"
+        "A feira de Lagarto acontece em mais de um dia da semana, com movimento aos domingos, segundas, quintas e sábados. Cada dia tem seu ritmo: há dias de feira grande, com corredores lotados e gente vinda dos povoados, e dias mais tranquilos, bons para comprar com calma.",
+        "O movimento começa cedo. Quem quer o melhor peixe, a carne mais fresca e as verduras recém-chegadas da roça costuma chegar nas primeiras horas da manhã."
       ],
       foto: {
-        arquivo: "img/feira-dias.jpg",
-        autorizada: false,
-        descricao: "[FOTO DA EQUIPE: movimento de um dia de feira, de preferência cedo, na montagem das bancas]",
-        alt: "[TEXTO DA EQUIPE: descrição da foto para leitores de tela]",
-        legenda: "[TEXTO DA EQUIPE: legenda curta]",
-        credito: "[TEXTO DA EQUIPE: nome do integrante que tirou a foto]"
+        arquivo: "img/feira-corredor-camarao-graos.jpg",
+        autorizada: true,
+        alt: "Corredor coberto e movimentado, com bancas de camarão seco, queijo e grãos embalados",
+        legenda: "",
+        credito: CREDITO_FOTOS
       }
     },
     setores: {
       texto: [
-        "[TEXTO DA EQUIPE: como a feira está organizada em mercados e setores. Sugestão: 1 parágrafo]"
+        "A feira se organiza em setores. No hortifrúti, bancas cobertas de lona azul exibem cenoura, chuchu, pepino, abobrinha, folhas, frutas e raízes, quase sempre em caixotes e com o preço escrito em papelão.",
+        "Nos corredores de secos ficam o camarão seco, o peixe salgado, os queijos, as castanhas e os grãos vendidos a granel. O setor de carnes reúne o mercado coberto, com suas paredes de cobogó, e as bancas ao ar livre, onde os cortes e os miúdos ficam pendurados à vista do freguês.",
+        "Há ainda espaço para utensílios e artigos do campo, como chapéus de couro, cordas, cabrestos, bolsas e espelhos. São produtos que lembram que Lagarto continua ligada à vida rural, mesmo sendo a maior cidade do interior sergipano."
       ],
-      // Um card por mercado/setor. Confira os nomes com a pesquisa da equipe:
+      // Um card por mercado/setor (foto + nome). "texto" é opcional:
       // pode mudar o "nome", apagar um bloco { ... } ou copiar um para criar outro.
       lista: [
         {
-          nome: "Mercado das Verduras",
-          texto: "[TEXTO DA EQUIPE: o que se encontra no Mercado das Verduras. Sugestão: 2 a 3 frases]",
-          foto: { arquivo: "img/feira-mercado-verduras.jpg", autorizada: false, descricao: "[FOTO DA EQUIPE: bancas do Mercado das Verduras]", alt: "[TEXTO DA EQUIPE: descrição da foto para leitores de tela]", legenda: "", credito: "[TEXTO DA EQUIPE: nome do integrante que tirou a foto]" }
+          nome: "Mercado de carnes",
+          texto: "",
+          foto: { arquivo: "img/feira-mercado-carnes.jpg", autorizada: true, alt: "Açougueiros atendendo um freguês no mercado de carnes coberto, com paredes de cobogó", legenda: "", credito: CREDITO_FOTOS }
         },
         {
-          nome: "Mercado da Banana",
-          texto: "[TEXTO DA EQUIPE: o que se encontra no Mercado da Banana. Sugestão: 2 a 3 frases]",
-          foto: { arquivo: "img/feira-mercado-banana.jpg", autorizada: false, descricao: "[FOTO DA EQUIPE: cachos de banana nas bancas do Mercado da Banana]", alt: "[TEXTO DA EQUIPE: descrição da foto para leitores de tela]", legenda: "", credito: "[TEXTO DA EQUIPE: nome do integrante que tirou a foto]" }
+          nome: "Carnes ao ar livre",
+          texto: "",
+          foto: { arquivo: "img/feira-carnes-penduradas.jpg", autorizada: true, alt: "Banca de carnes ao ar livre, com cortes pendurados e miúdos sobre a mesa", legenda: "", credito: CREDITO_FOTOS }
         },
         {
-          nome: "Carnes",
-          texto: "[TEXTO DA EQUIPE: o setor de carnes. Sugestão: 2 a 3 frases]",
-          foto: { arquivo: "img/feira-carnes.jpg", autorizada: false, descricao: "[FOTO DA EQUIPE: balcões do setor de carnes]", alt: "[TEXTO DA EQUIPE: descrição da foto para leitores de tela]", legenda: "", credito: "[TEXTO DA EQUIPE: nome do integrante que tirou a foto]" }
-        },
-        {
-          nome: "Roupas",
-          texto: "[TEXTO DA EQUIPE: o setor de roupas, calçados e tecidos. Sugestão: 2 a 3 frases]",
-          foto: { arquivo: "img/feira-roupas.jpg", autorizada: false, descricao: "[FOTO DA EQUIPE: bancas de roupas e calçados]", alt: "[TEXTO DA EQUIPE: descrição da foto para leitores de tela]", legenda: "", credito: "[TEXTO DA EQUIPE: nome do integrante que tirou a foto]" }
-        },
-        {
-          nome: "Utensílios",
-          texto: "[TEXTO DA EQUIPE: o setor de utensílios (panelas, peças de barro, cestos, ferramentas). Sugestão: 2 a 3 frases]",
-          foto: { arquivo: "img/feira-utensilios.jpg", autorizada: false, descricao: "[FOTO DA EQUIPE: bancas de utensílios domésticos e artesanato]", alt: "[TEXTO DA EQUIPE: descrição da foto para leitores de tela]", legenda: "", credito: "[TEXTO DA EQUIPE: nome do integrante que tirou a foto]" }
+          nome: "Artigos do campo",
+          texto: "",
+          foto: { arquivo: "img/feira-chapeus-e-artigos.jpg", autorizada: true, alt: "Banca com chapéus de couro, espelhos, bolsas, cordas e cabrestos pendurados", legenda: "", credito: CREDITO_FOTOS }
         }
       ]
     },
     identidade: {
       texto: [
-        "[TEXTO DA EQUIPE: por que a feira faz parte da identidade lagartense — encontros, modo de falar, negociação, tradição passada entre gerações, relação com a zona rural. Sugestão: 2 a 3 parágrafos]"
-      ],
-      foto: {
-        arquivo: "img/feira-identidade.jpg",
-        autorizada: false,
-        descricao: "[FOTO DA EQUIPE: cena de conversa ou negociação entre feirante e freguês (com autorização das pessoas)]",
-        alt: "[TEXTO DA EQUIPE: descrição da foto para leitores de tela]",
-        legenda: "[TEXTO DA EQUIPE: legenda curta]",
-        credito: "[TEXTO DA EQUIPE: nome do integrante que tirou a foto]"
-      }
+        "Em Lagarto, existe até uma palavra para o orgulho local: lagartinidade. A feira é uma das expressões mais fortes desse sentimento, porque nela a identidade não é encenada, é vivida no dia a dia.",
+        "É na feira que se ouve o sotaque, as expressões e as brincadeiras típicas da região, que se aprende com os mais velhos a escolher um inhame ou uma tilápia e que se mantém viva a confiança entre quem vende e quem compra. Por isso, entendemos a feira como um retrato da Sergipanidade no cotidiano."
+      ]
     }
   },
 
@@ -254,57 +241,77 @@ var CONTEUDO = {
      PÁGINA: SABORES DA FEIRA (sabores.html)
      ================================================================== */
   sabores: {
-    introducao: "[TEXTO DA EQUIPE: introdução da página sobre os sabores da feira. Sugestão: 1 a 2 frases]",
+    introducao: "Da roça para a banca, a feira reúne os sabores que estão na mesa do sergipano: raízes, frutas, derivados da mandioca, peixes, carnes e os lanches feitos na hora. Aqui você conhece um pouco de cada um.",
     comidas: {
       texto: [
-        "[TEXTO DA EQUIPE: comidas típicas vendidas ou preparadas na feira. Sugestão: 2 a 3 parágrafos]"
+        "Ninguém passa pela feira sem parar para um lanche. O pastel frito na hora, servido em saquinho de papel, é um clássico, e combina com o caldo de cana moído na frente do cliente.",
+        "Esses pequenos negócios fazem parte da paisagem da feira e alimentam tanto quem compra quanto quem trabalha desde a madrugada."
       ],
       foto: {
-        arquivo: "img/sabores-comidas.jpg",
-        autorizada: false,
-        descricao: "[FOTO DA EQUIPE: prato ou lanche típico vendido na feira]",
-        alt: "[TEXTO DA EQUIPE: descrição da foto para leitores de tela]",
-        legenda: "[TEXTO DA EQUIPE: legenda curta]",
-        credito: "[TEXTO DA EQUIPE: nome do integrante que tirou a foto]"
+        arquivo: "img/sabores-pastel.jpg",
+        autorizada: true,
+        alt: "Pastéis fritos na hora sobre a grelha de uma barraca, um deles sendo colocado em saquinho de papel",
+        legenda: "",
+        credito: CREDITO_FOTOS
       }
     },
     roca: {
       texto: [
-        "[TEXTO DA EQUIPE: produtos da roça — o que chega da zona rural (feijão, milho, queijo, ovos, galinha de capoeira etc.). Sugestão: 2 parágrafos]"
+        "Boa parte do que se vende na feira vem da agricultura familiar de Lagarto e da região. Inhame, batata-doce, macaxeira, limão, laranja e verduras chegam dos povoados e são vendidos direto pelo produtor ou por feirantes que compram na roça.",
+        "Esses produtos estão na base da alimentação sergipana: o inhame e a batata-doce do café da manhã, o limão do tempero, as folhas e legumes do almoço de todo dia."
       ],
       foto: {
-        arquivo: "img/sabores-roca.jpg",
-        autorizada: false,
-        descricao: "[FOTO DA EQUIPE: produtos da roça arrumados na banca]",
-        alt: "[TEXTO DA EQUIPE: descrição da foto para leitores de tela]",
-        legenda: "[TEXTO DA EQUIPE: legenda curta]",
-        credito: "[TEXTO DA EQUIPE: nome do integrante que tirou a foto]"
+        arquivo: "img/sabores-inhame-batata-doce.jpg",
+        autorizada: true,
+        alt: "Banca com inhames, batatas-doces roxas e brancas e limões",
+        legenda: "",
+        credito: CREDITO_FOTOS
       }
     },
     mandioca: {
       texto: [
-        "[TEXTO DA EQUIPE: farinha, beiju e outros derivados da mandioca — de onde vêm, como são feitos e vendidos. Sugestão: 2 a 3 parágrafos]"
+        "A mandioca é uma das culturas mais importantes da região, e seus derivados têm lugar garantido na feira. A massa de tapioca, vendida fresca e embalada, vira beiju, tapioca e bolo nas cozinhas lagartenses.",
+        "Farinha, goma e massa puba completam essa tradição, que liga a feira às casas de farinha do interior e a um saber passado de geração em geração."
       ],
       foto: {
-        arquivo: "img/sabores-farinha.jpg",
-        autorizada: false,
-        descricao: "[FOTO DA EQUIPE: sacos ou caixotes de farinha e beijus na banca]",
-        alt: "[TEXTO DA EQUIPE: descrição da foto para leitores de tela]",
-        legenda: "[TEXTO DA EQUIPE: legenda curta]",
-        credito: "[TEXTO DA EQUIPE: nome do integrante que tirou a foto]"
+        arquivo: "img/sabores-massa-tapioca.jpg",
+        autorizada: true,
+        alt: "Massa de tapioca fresca embalada em saquinhos plásticos e empilhada na banca",
+        legenda: "",
+        credito: CREDITO_FOTOS
       }
     },
-    frutas: {
+    peixes: {
       texto: [
-        "[TEXTO DA EQUIPE: frutas da região encontradas na feira e as épocas de cada uma. Sugestão: 2 parágrafos]"
+        "O setor de peixes é um dos mais movimentados. Tilápias e outros peixes são escamados e cortados na hora, sobre tábuas de madeira, enquanto o freguês espera e escolhe o corte.",
+        "Ao lado, o camarão seco e o peixe seco são vendidos a granel, ingredientes indispensáveis em pratos como a moqueca, o pirão e os quitutes de fim de semana. Os caranguejos, amarrados em cordas, e o bacalhau salgado mostram que a feira também é ponto de encontro entre o sertão e o litoral sergipano."
       ],
       foto: {
-        arquivo: "img/sabores-frutas.jpg",
-        autorizada: false,
-        descricao: "[FOTO DA EQUIPE: frutas da região em caixotes ou bacias]",
-        alt: "[TEXTO DA EQUIPE: descrição da foto para leitores de tela]",
-        legenda: "[TEXTO DA EQUIPE: legenda curta]",
-        credito: "[TEXTO DA EQUIPE: nome do integrante que tirou a foto]"
+        arquivo: "img/sabores-tratando-tilapia.jpg",
+        autorizada: true,
+        alt: "Peixeiro escamando uma tilápia sobre a tábua de madeira",
+        legenda: "",
+        credito: CREDITO_FOTOS
+      },
+      // Cards com foto abaixo do texto (mesmo modelo dos "Mercados e setores")
+      cards: [
+        { nome: "Peixe cortado na hora", foto: { arquivo: "img/sabores-peixeiro-cortando.jpg", autorizada: true, alt: "Peixeiro cortando peixe na banca, com tilápias e outros peixes expostos", legenda: "", credito: CREDITO_FOTOS } },
+        { nome: "Camarão e peixe seco", foto: { arquivo: "img/sabores-camarao-peixe-seco.jpg", autorizada: true, alt: "Camarão seco e peixe seco vendidos a granel, em montes e sacos sobre a banca", legenda: "", credito: CREDITO_FOTOS } },
+        { nome: "Caranguejos", foto: { arquivo: "img/sabores-caranguejo.jpg", autorizada: true, alt: "Caranguejos amarrados em cordas, à venda ao lado da banca", legenda: "", credito: CREDITO_FOTOS } },
+        { nome: "Bacalhau", foto: { arquivo: "img/sabores-bacalhau.jpg", autorizada: true, alt: "Bacalhau salgado em uma caixa de papelão", legenda: "", credito: CREDITO_FOTOS } }
+      ]
+    },
+    carnes: {
+      texto: [
+        "As carnes têm destaque na feira, tanto no mercado coberto quanto nas bancas ao ar livre. Os cortes ficam expostos e são preparados na hora, do jeito que o freguês pede.",
+        "Miúdos como fato, bucho e mocotó também fazem sucesso, porque são a base de pratos tradicionais da culinária nordestina, como a buchada, o sarapatel e o caldo de mocotó."
+      ],
+      foto: {
+        arquivo: "img/sabores-carnes-banca.jpg",
+        autorizada: true,
+        alt: "Cortes de carne bovina expostos na mesa de uma banca, com o açougueiro ao lado",
+        legenda: "",
+        credito: CREDITO_FOTOS
       }
     }
   },
@@ -313,69 +320,16 @@ var CONTEUDO = {
      PÁGINA: GENTE DA FEIRA (gente-da-feira.html)
      ================================================================== */
   genteDaFeira: {
-    introducao: "[TEXTO DA EQUIPE: introdução da página sobre as pessoas da feira. Sugestão: 1 a 2 frases]",
-    perfisIntro: "[TEXTO DA EQUIPE: frase curta sobre as entrevistas feitas com os feirantes]",
-    // Perfis de feirantes entrevistados pela equipe.
-    // IMPORTANTE (LGPD): "autorizado" é a autorização de uso de imagem e voz
-    // assinada pelo feirante.
-    //   autorizado: false → o site NÃO mostra a foto nem o nome (aparece só "Feirante")
-    //   autorizado: true  → mostra o nome; a foto aparece se também tiver autorizada: true
-    // Para preencher, troque só os textos entre aspas de cada campo:
-    //   nome         → nome ou apelido, como o feirante prefere ser chamado
-    //   tempoNaFeira → há quanto tempo está na feira (ex.: "30 anos")
-    //   banca        → o que vende e em qual setor
-    //   relato       → trecho da entrevista, com as palavras do próprio feirante
-    // Para mais perfis, copie um bloco { ... } inteiro (feirante-05.jpg etc.).
-    perfis: [
-      // ---------- FEIRANTE 1 ----------
-      {
-        autorizado: false,
-        nome: "[TEXTO DA EQUIPE: nome ou apelido do feirante 1]",
-        tempoNaFeira: "[TEXTO DA EQUIPE: há quanto tempo está na feira]",
-        banca: "[TEXTO DA EQUIPE: o que vende e em qual setor]",
-        relato: "[TEXTO DA EQUIPE: trecho do relato do feirante 1, com as palavras dele]",
-        foto: { arquivo: "img/feirante-01.jpg", autorizada: false, descricao: "[FOTO DA EQUIPE: retrato do feirante 1 na sua banca]", alt: "[TEXTO DA EQUIPE: descrição da foto para leitores de tela]", legenda: "", credito: "[TEXTO DA EQUIPE: nome do integrante que tirou a foto]" }
-      },
-      // ---------- FEIRANTE 2 ----------
-      {
-        autorizado: false,
-        nome: "[TEXTO DA EQUIPE: nome ou apelido do feirante 2]",
-        tempoNaFeira: "[TEXTO DA EQUIPE: há quanto tempo está na feira]",
-        banca: "[TEXTO DA EQUIPE: o que vende e em qual setor]",
-        relato: "[TEXTO DA EQUIPE: trecho do relato do feirante 2, com as palavras dele]",
-        foto: { arquivo: "img/feirante-02.jpg", autorizada: false, descricao: "[FOTO DA EQUIPE: retrato do feirante 2 na sua banca]", alt: "[TEXTO DA EQUIPE: descrição da foto para leitores de tela]", legenda: "", credito: "[TEXTO DA EQUIPE: nome do integrante que tirou a foto]" }
-      },
-      // ---------- FEIRANTE 3 ----------
-      {
-        autorizado: false,
-        nome: "[TEXTO DA EQUIPE: nome ou apelido do feirante 3]",
-        tempoNaFeira: "[TEXTO DA EQUIPE: há quanto tempo está na feira]",
-        banca: "[TEXTO DA EQUIPE: o que vende e em qual setor]",
-        relato: "[TEXTO DA EQUIPE: trecho do relato do feirante 3, com as palavras dele]",
-        foto: { arquivo: "img/feirante-03.jpg", autorizada: false, descricao: "[FOTO DA EQUIPE: retrato do feirante 3 na sua banca]", alt: "[TEXTO DA EQUIPE: descrição da foto para leitores de tela]", legenda: "", credito: "[TEXTO DA EQUIPE: nome do integrante que tirou a foto]" }
-      },
-      // ---------- FEIRANTE 4 ----------
-      {
-        autorizado: false,
-        nome: "[TEXTO DA EQUIPE: nome ou apelido do feirante 4]",
-        tempoNaFeira: "[TEXTO DA EQUIPE: há quanto tempo está na feira]",
-        banca: "[TEXTO DA EQUIPE: o que vende e em qual setor]",
-        relato: "[TEXTO DA EQUIPE: trecho do relato do feirante 4, com as palavras dele]",
-        foto: { arquivo: "img/feirante-04.jpg", autorizada: false, descricao: "[FOTO DA EQUIPE: retrato do feirante 4 na sua banca]", alt: "[TEXTO DA EQUIPE: descrição da foto para leitores de tela]", legenda: "", credito: "[TEXTO DA EQUIPE: nome do integrante que tirou a foto]" }
-      }
+    introducao: "A feira só existe por causa das pessoas que a fazem acontecer. Muitos feirantes trabalham ali há décadas, herdaram a banca dos pais e conhecem os fregueses pelo nome.",
+    galeriaIntro: [
+      "O dia começa antes do sol: montar a lona, arrumar os caixotes, tratar o peixe e cortar a carne. Durante a manhã, o trabalho se mistura com a conversa, o cafezinho, a pechincha e, às vezes, o fiado anotado no caderno.",
+      "Nesta seção apresentamos alguns desses trabalhadores, como o vendedor de caldo de cana, o peixeiro e o açougueiro, que mantêm viva uma das tradições mais antigas de Lagarto."
     ],
-    galeriaIntro: "[TEXTO DA EQUIPE: frase curta apresentando a galeria de fotos da feira]",
-    // Galeria: adicione ou remova itens à vontade (img/galeria-feira-10.jpg etc.)
+    // Galeria: adicione ou remova itens à vontade
     galeria: [
-      { arquivo: "img/galeria-feira-01.jpg", autorizada: false, descricao: "[FOTO DA EQUIPE: vista de cima das bancas e toldos]", alt: "[TEXTO DA EQUIPE: descrição da foto]", legenda: "", credito: "[TEXTO DA EQUIPE: autor da foto]" },
-      { arquivo: "img/galeria-feira-02.jpg", autorizada: false, descricao: "[FOTO DA EQUIPE: verduras e temperos arrumados na banca]", alt: "[TEXTO DA EQUIPE: descrição da foto]", legenda: "", credito: "[TEXTO DA EQUIPE: autor da foto]" },
-      { arquivo: "img/galeria-feira-03.jpg", autorizada: false, descricao: "[FOTO DA EQUIPE: etiquetas de preço escritas à mão]", alt: "[TEXTO DA EQUIPE: descrição da foto]", legenda: "", credito: "[TEXTO DA EQUIPE: autor da foto]" },
-      { arquivo: "img/galeria-feira-04.jpg", autorizada: false, descricao: "[FOTO DA EQUIPE: feirante atendendo um freguês (com autorização)]", alt: "[TEXTO DA EQUIPE: descrição da foto]", legenda: "", credito: "[TEXTO DA EQUIPE: autor da foto]" },
-      { arquivo: "img/galeria-feira-05.jpg", autorizada: false, descricao: "[FOTO DA EQUIPE: farinha e beiju na banca]", alt: "[TEXTO DA EQUIPE: descrição da foto]", legenda: "", credito: "[TEXTO DA EQUIPE: autor da foto]" },
-      { arquivo: "img/galeria-feira-06.jpg", autorizada: false, descricao: "[FOTO DA EQUIPE: caixotes de frutas]", alt: "[TEXTO DA EQUIPE: descrição da foto]", legenda: "", credito: "[TEXTO DA EQUIPE: autor da foto]" },
-      { arquivo: "img/galeria-feira-07.jpg", autorizada: false, descricao: "[FOTO DA EQUIPE: carrinho de mão ou carroça levando mercadorias]", alt: "[TEXTO DA EQUIPE: descrição da foto]", legenda: "", credito: "[TEXTO DA EQUIPE: autor da foto]" },
-      { arquivo: "img/galeria-feira-08.jpg", autorizada: false, descricao: "[FOTO DA EQUIPE: utensílios, cestos ou peças de barro]", alt: "[TEXTO DA EQUIPE: descrição da foto]", legenda: "", credito: "[TEXTO DA EQUIPE: autor da foto]" },
-      { arquivo: "img/galeria-feira-09.jpg", autorizada: false, descricao: "[FOTO DA EQUIPE: fim de feira, bancas sendo desmontadas]", alt: "[TEXTO DA EQUIPE: descrição da foto]", legenda: "", credito: "[TEXTO DA EQUIPE: autor da foto]" }
+      { arquivo: "img/gente-caldo-de-cana.jpg", autorizada: true, alt: "Vendedor de caldo de cana colocando uma cana na moenda", legenda: "O vendedor de caldo de cana", credito: CREDITO_FOTOS },
+      { arquivo: "img/gente-banca-de-peixe.jpg", autorizada: true, alt: "Peixeiro limpando peixe na banca enquanto uma freguesa espera", legenda: "O peixeiro", credito: CREDITO_FOTOS },
+      { arquivo: "img/gente-cortando-carne.jpg", autorizada: true, alt: "Açougueiro cortando carne na banca, com facas e cortes sobre a mesa", legenda: "O açougueiro", credito: CREDITO_FOTOS }
     ]
   },
 
@@ -383,61 +337,56 @@ var CONTEUDO = {
      PÁGINA: AJUDA AO VISITANTE / ONDE ENCONTRAR (visitante.html)
      ================================================================== */
   visitante: {
-    introducao: "[TEXTO DA EQUIPE: introdução curta para quem quer visitar a feira. Sugestão: 1 a 2 frases]",
+    introducao: "Quer conhecer a Feira de Lagarto de perto? Aqui você encontra onde ela fica, os dias de funcionamento e algumas dicas para aproveitar a visita como um verdadeiro lagartense.",
     ondeFica: {
       texto: [
-        "[TEXTO DA EQUIPE: onde fica a feira na cidade e quais ruas e mercados ela ocupa. Sugestão: 1 parágrafo]"
+        "A feira acontece no centro de Lagarto, em torno dos mercados municipais, como o Mercado Municipal Rosendo Ribeiro e o Mercado José Corrêa Sobrinho, e se espalha pelas ruas vizinhas com bancas cobertas por lonas e toldos."
       ],
       // Endereço mostrado na página
-      endereco: "[TEXTO DA EQUIPE: endereço ou ponto de referência da feira, ex.: nome da rua ou do mercado, bairro, Lagarto-SE]",
+      endereco: "Mercado Municipal Rosendo Ribeiro e entorno – Centro, Lagarto – SE, 49400-000",
       comoChegar: [
-        "[TEXTO DA EQUIPE: como chegar à feira — de carro, ônibus ou a pé, onde estacionar. Sugestão: 1 parágrafo]"
-      ],
-      foto: {
-        arquivo: "img/visitante-feira.jpg",
-        autorizada: false,
-        descricao: "[FOTO DA EQUIPE: entrada da feira ou rua de acesso, que ajude o visitante a reconhecer o lugar]",
-        alt: "[TEXTO DA EQUIPE: descrição da foto para leitores de tela]",
-        legenda: "[TEXTO DA EQUIPE: legenda curta]",
-        credito: "[TEXTO DA EQUIPE: nome do integrante que tirou a foto]"
-      }
+        "Quem mora em Lagarto chega facilmente a pé, de moto ou de carro, já que a feira fica no centro da cidade. Para quem vem de fora, Lagarto fica a cerca de 78 km de Aracaju e recebe linhas de ônibus intermunicipais e vans da região. Nos dias de feira o trânsito no entorno fica intenso, então o ideal é estacionar nas ruas próximas e seguir a pé. Na dúvida, é só perguntar por “a feira” ou “o mercado”: qualquer lagartense sabe indicar."
+      ]
     },
     // O que é pesquisado no mapa do Google (nome do lugar + "Lagarto - SE"
     // ou o endereço completo). Enquanto tiver o marcador, o mapa mostra só "Lagarto - SE".
-    buscaMapa: "[TEXTO DA EQUIPE: nome do mercado ou endereço da feira + Lagarto - SE]",
+    buscaMapa: "Mercado Municipal Rosendo Ribeiro, Lagarto, SE",
     // Dias e horários da feira: uma linha por item da tabela.
     // Copie ou apague blocos { ... } à vontade. "observacao" pode ficar vazia ("").
     diasHorarios: [
-      { dia: "[TEXTO DA EQUIPE: dia da semana]", horario: "[TEXTO DA EQUIPE: horário, ex.: das 5h às 13h]", observacao: "[TEXTO DA EQUIPE: observação, ex.: dia de maior movimento, ou deixe vazio]" },
-      { dia: "[TEXTO DA EQUIPE: dia da semana]", horario: "[TEXTO DA EQUIPE: horário]", observacao: "[TEXTO DA EQUIPE: observação, ou deixe vazio]" }
+      { dia: "Domingo", horario: "Pela manhã, a partir das primeiras horas", observacao: "Feira tradicional de fim de semana" },
+      { dia: "Segunda-feira", horario: "Pela manhã, a partir das primeiras horas", observacao: "Início da semana, bom para abastecer a casa" },
+      { dia: "Quinta-feira", horario: "Pela manhã, a partir das primeiras horas", observacao: "Feira do meio da semana" },
+      { dia: "Sábado", horario: "Pela manhã, a partir das primeiras horas", observacao: "Movimento de fim de semana" }
     ],
-    horariosObservacao: "[TEXTO DA EQUIPE: observação geral sobre horários, ex.: horários de cada mercado, feriados]",
+    horariosObservacao: "A feira funciona aos domingos, segundas, quintas e sábados, principalmente pela manhã. Para encontrar peixe, carne e verduras mais frescos, chegue cedo: no fim da manhã muitas bancas já começam a desmontar.",
     // Uma dica por item: { titulo: "...", texto: "..." }
     dicas: [
-      { titulo: "Leve dinheiro trocado", texto: "[TEXTO DA EQUIPE: dica sobre dinheiro trocado e formas de pagamento aceitas]" },
-      { titulo: "Chegue cedo", texto: "[TEXTO DA EQUIPE: dica sobre o melhor horário para chegar]" },
-      { titulo: "Leve sua sacola", texto: "[TEXTO DA EQUIPE: dica sobre levar sacola, bolsa ou carrinho de feira]" },
-      { titulo: "[TEXTO DA EQUIPE: título de outra dica (opcional — apague este bloco se não usar)]", texto: "[TEXTO DA EQUIPE: texto da dica]" }
+      { titulo: "Leve dinheiro trocado", texto: "Nem toda banca aceita cartão ou Pix." },
+      { titulo: "Chegue cedo", texto: "Chegue cedo para peixe, carne e verduras mais frescas." },
+      { titulo: "Leve sua sacola", texto: "Leve sacolas reutilizáveis e vá de roupas leves." },
+      { titulo: "Use calçado confortável", texto: "Use calçado fechado ou confortável, porque o chão pode ficar molhado no setor de peixes e carnes." },
+      { titulo: "Pergunte e pechinche", texto: "Não tenha vergonha de perguntar e pechinchar: faz parte da feira." }
     ],
     contatoIntro: "Tem alguma dúvida, sugestão ou história sobre a feira de Lagarto para compartilhar? Envie sua mensagem pelo formulário abaixo."
   },
 
   /* ==================================================================
      PÁGINA: LEI DE PROTEÇÃO DE DADOS (lgpd.html)
-     Texto-base escrito como modelo. A equipe deve conferir e adaptar
-     tudo o que estiver marcado com [REVISAR PELA EQUIPE].
      Os "id" são usados pelo menu: não mude.
      ================================================================== */
   lgpd: {
-    atualizacao: "[REVISAR PELA EQUIPE: data da última atualização, ex.: 21 de dezembro de 2026]",
+    atualizacao: "21 de dezembro de 2026",
     introducao: "Esta página explica, de forma simples, como este site trata dados pessoais, de acordo com a Lei Geral de Proteção de Dados Pessoais (LGPD — Lei nº 13.709/2018).",
     secoes: [
       {
         id: "privacidade",
         titulo: "Quem somos e a quem se aplica esta política",
         texto: [
-          "Este site é um trabalho acadêmico, sem fins lucrativos, produzido por estudantes da disciplina de Gerência de Projetos do Instituto Federal de Sergipe (IFS). A equipe responsável pelo site é a controladora dos dados pessoais eventualmente tratados aqui.",
-          "Esta política vale para todas as páginas deste site. [REVISAR PELA EQUIPE: confirme o nome da instituição, do curso e da equipe responsável.]"
+          "Este site respeita a Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018). Ele é um projeto acadêmico, sem fins comerciais, e não coleta dados pessoais dos visitantes além dos estritamente necessários ao seu funcionamento.",
+          "Cookies: utilizamos apenas o armazenamento local do navegador para lembrar se você aceitou ou recusou o aviso de cookies. Não usamos cookies de rastreamento nem de publicidade.",
+          "Formulário de contato: se você nos enviar uma mensagem, seu nome e e-mail serão usados apenas para responder ao contato e não serão compartilhados com terceiros.",
+          "Direitos do titular: você pode solicitar a qualquer momento a confirmação, a correção ou a exclusão dos seus dados, entrando em contato com a equipe pelo e-mail " + EMAIL_CONTATO + "."
         ]
       },
       {
@@ -446,8 +395,8 @@ var CONTEUDO = {
         texto: [
           "O site não pede cadastro e não coleta dados pessoais automaticamente para a equipe.",
           "Sua escolha sobre cookies (aceitar ou recusar) fica salva apenas no seu próprio navegador (armazenamento local), e não é enviada para a equipe.",
-          "O serviço de hospedagem do site pode registrar dados técnicos de acesso, como endereço IP, data e hora, conforme a política de privacidade do próprio serviço. [REVISAR PELA EQUIPE: informe onde o site está hospedado, ex.: GitHub Pages ou Vercel.]",
-          "O formulário de contato, por padrão, não envia mensagens para lugar nenhum. Se a equipe ativar o envio, serão tratados apenas os dados que você digitar (nome, e-mail e mensagem). [REVISAR PELA EQUIPE: atualize este trecho se o formulário for ligado a algum serviço.]"
+          "Este site está hospedado no GitHub Pages, que pode registrar o endereço IP dos visitantes por motivos de segurança, conforme a política de privacidade do GitHub.",
+          "O formulário de contato, por padrão, não envia mensagens para lugar nenhum. Se a equipe ativar o envio, serão tratados apenas os dados que você digitar (nome, e-mail e mensagem)."
         ]
       },
       {
@@ -456,7 +405,7 @@ var CONTEUDO = {
         texto: [
           "Os dados enviados pelo formulário de contato, quando ativado, serão usados somente para responder à sua mensagem e não serão compartilhados, vendidos ou usados para outros fins.",
           "Os dados de pessoas entrevistadas (nome, imagem e voz) são usados apenas para fins educativos e culturais, dentro deste projeto, com a autorização de cada pessoa.",
-          "Os dados serão guardados apenas pelo tempo necessário para o trabalho acadêmico. [REVISAR PELA EQUIPE: defina por quanto tempo os dados ficam guardados e quando serão apagados.]"
+          "Os dados recebidos pelo contato serão guardados apenas até o fim do semestre letivo (janeiro de 2027) e depois apagados."
         ]
       },
       {
@@ -464,8 +413,8 @@ var CONTEUDO = {
         titulo: "Cookies e conteúdo de terceiros",
         texto: [
           "Este site não usa cookies próprios de publicidade ou de rastreamento.",
-          "A página Ajuda ao visitante pode exibir um mapa do Google Maps. O Google pode usar cookies e coletar dados de navegação quando o mapa é carregado, conforme a política de privacidade do Google. Se você recusar os cookies, o mapa só será carregado quando você clicar no botão para exibi-lo.",
-          "As fontes de texto do site são carregadas do Google Fonts, o que envolve o envio do seu endereço IP ao Google. [REVISAR PELA EQUIPE: confirme se o site continua usando Google Fonts e Google Maps.]",
+          "A página Ajuda ao visitante pode exibir um mapa do Google Maps. O Google pode usar cookies e coletar dados de navegação quando o mapa é carregado, conforme a política de privacidade do Google. Enquanto você não aceitar os cookies, o mapa só é carregado se você clicar no botão para exibi-lo.",
+          "As fontes de texto do site são carregadas do Google Fonts, o que envolve o envio do seu endereço IP ao Google.",
           "Você pode mudar sua escolha a qualquer momento pelo botão “Alterar minha escolha de cookies”, abaixo."
         ]
       },
@@ -481,27 +430,24 @@ var CONTEUDO = {
         id: "imagem-voz",
         titulo: "Uso de imagem e voz",
         texto: [
-          "As fotos, gravações e relatos publicados neste site foram produzidos pela equipe. Fotos em que pessoas aparecem só são publicadas com a autorização de uso de imagem e voz assinada por cada pessoa fotografada ou gravada (ou por seu responsável legal, no caso de menores de 18 anos). [REVISAR PELA EQUIPE]",
-          "A autorização informa a finalidade (trabalho acadêmico e divulgação cultural neste site), é gratuita e pode ser revogada a qualquer momento. Se você aparece em alguma foto ou relato e deseja que o conteúdo seja retirado, fale com a equipe e ele será removido.",
-          "Pessoas que aparecem ao fundo de fotos tiradas na feira e que não autorizaram o uso terão o rosto desfocado ou a foto não será publicada. [REVISAR PELA EQUIPE: confirme se todas as autorizações foram assinadas e onde estão guardadas.]"
+          "As fotos deste site foram tiradas por Pedro Henrique dos Santos Lino na Feira de Lagarto e são usadas com fins exclusivamente educativos. Nesta versão do site não foram realizadas entrevistas: não publicamos nomes, relatos nem gravações de voz de feirantes ou frequentadores.",
+          "Se você aparece em alguma imagem e deseja que ela seja retirada, basta enviar um e-mail para " + EMAIL_CONTATO + ". A imagem será removida o mais rápido possível, sem nenhum custo."
         ]
       },
       {
         id: "feirantes",
-        titulo: "Autorização de imagem e voz dos feirantes entrevistados",
+        titulo: "Autorização de imagem e voz dos feirantes",
         texto: [
-          "Os feirantes entrevistados pela equipe assinam um termo de autorização de uso de imagem e voz antes da publicação do seu nome, da sua foto e do trecho do seu relato na página Gente da feira. [REVISAR PELA EQUIPE]",
-          "Enquanto a autorização de um feirante não estiver assinada, o site não mostra a foto nem o nome dessa pessoa: o perfil aparece apenas como “Feirante”. [REVISAR PELA EQUIPE: decida se, nesse caso, o relato também deve ficar fora do site até a autorização.]",
-          "O feirante escolhe como quer ser identificado (nome completo, primeiro nome ou apelido) e pode pedir, a qualquer momento e sem nenhum custo, que seu perfil, sua foto ou seu relato sejam corrigidos ou retirados do site, falando com qualquer integrante da equipe ou pelo e-mail indicado na seção Contato. [REVISAR PELA EQUIPE]",
-          "As gravações de voz das entrevistas são usadas apenas para a equipe transcrever os relatos e não são publicadas no site. [REVISAR PELA EQUIPE: confirme se alguma gravação será publicada e, se sim, atualize este trecho.]",
-          "[TEXTO DA EQUIPE: explique como o termo de autorização foi apresentado aos feirantes (papel ou formulário on-line), o que ele dizia, quantas autorizações foram colhidas e onde ficam guardadas. Sugestão: 1 a 2 parágrafos]"
+          "Caso novas entrevistas sejam feitas, cada feirante assinará um termo de autorização de uso de imagem e voz antes de qualquer publicação.",
+          "Enquanto a autorização de um feirante não estiver assinada, o site não mostra a foto nem o nome dessa pessoa: o perfil aparece apenas como “Feirante”.",
+          "O feirante escolhe como quer ser identificado (nome completo, primeiro nome ou apelido) e pode pedir, a qualquer momento e sem nenhum custo, que seu perfil, sua foto ou seu relato sejam corrigidos ou retirados do site, falando com qualquer integrante da equipe ou pelo e-mail indicado na seção Contato."
         ]
       },
       {
         id: "contato-lgpd",
         titulo: "Contato",
         texto: [
-          "Dúvidas, pedidos ou reclamações sobre dados pessoais podem ser enviados para o e-mail da equipe informado abaixo. [REVISAR PELA EQUIPE: indique o integrante responsável por responder aos pedidos.]"
+          "Dúvidas, pedidos ou reclamações sobre dados pessoais podem ser enviados para o e-mail da equipe informado abaixo. O responsável por responder aos pedidos é Pedro Henrique dos Santos Lino."
         ]
       }
     ]

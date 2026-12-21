@@ -19,9 +19,10 @@
       ["setores", "Mercados e setores"], ["identidade", "Feira como identidade lagartense"] ] },
     { pagina: "sabores", href: "sabores.html", rotulo: "Sabores da feira", secoes: [
       ["comidas", "Comidas típicas"], ["roca", "Produtos da roça"],
-      ["mandioca", "Farinha, beiju e derivados da mandioca"], ["frutas", "Frutas da região"] ] },
+      ["mandioca", "Farinha, beiju e derivados da mandioca"], ["peixes", "Peixes e frutos do mar"],
+      ["carnes", "Carnes"] ] },
     { pagina: "gente-da-feira", href: "gente-da-feira.html", rotulo: "Gente da feira", secoes: [
-      ["perfis", "Perfis de feirantes"], ["galeria", "Galeria de fotos"] ] },
+      ["galeria", "Galeria de fotos"] ] },
     { pagina: "visitante", href: "visitante.html", rotulo: "Onde encontrar", secoes: [
       ["onde-fica", "Onde fica e como chegar"], ["horarios", "Dias e horários"],
       ["mapa", "Mapa"], ["dicas", "Dicas para a visita"], ["contato", "Fale com a equipe"] ] },
@@ -63,10 +64,16 @@
     return /^\s*\[(TEXTO DA EQUIPE|FOTO DA EQUIPE|REFERÊNCIA DA EQUIPE)/.test(String(s || ""));
   }
 
-  // Texto seguro + destaque visual dos marcadores ainda não preenchidos
+  // Texto seguro + destaque visual dos marcadores ainda não preenchidos.
+  // Outros trechos entre [colchetes] que começam com duas maiúsculas
+  // (ex.: [CONFIRMAR ...], [NOME DO CANAL]) ganham a classe .pendente.
+  // "[s.d.]" e "[S. l.: s. n.]" das referências ABNT não são destacados.
   function textoComMarcadores(s) {
-    return escapar(s).replace(RE_MARCADOR, function (m) {
-      return '<mark class="marcador-inline">' + m + "</mark>";
+    return escapar(s).replace(/\[[^\[\]]+\]/g, function (m) {
+      RE_MARCADOR.lastIndex = 0;
+      if (RE_MARCADOR.test(m)) return '<mark class="marcador-inline">' + m + "</mark>";
+      if (/^\[[A-ZÀ-Ú]{2}/.test(m)) return '<mark class="pendente">' + m + "</mark>";
+      return m;
     });
   }
 
@@ -403,16 +410,22 @@
     });
   }
 
-  /* ---------- Página A Feira: cards de mercados e setores ---------- */
-  function montarSetores() {
-    var alvo = document.getElementById("lista-setores");
-    if (!alvo) return;
-    ((C.feira.setores || {}).lista || []).forEach(function (s, i) {
+  /* ---------- Cards com foto: mercados e setores (A Feira) e data-cards ---------- */
+  function preencherCards(alvo, lista) {
+    (lista || []).forEach(function (s, i) {
       alvo.appendChild(el("li", { class: "setor setor-" + (i % 4) }, [
         figura(s.foto),
         el("h3", { class: "setor-nome" }, [el("span", { class: "etiqueta", html: textoComMarcadores(s.nome) })]),
-        el("p", { html: textoComMarcadores(s.texto), class: ehMarcador(s.texto) ? "marcador" : "" })
+        s.texto ? el("p", { html: textoComMarcadores(s.texto), class: ehMarcador(s.texto) ? "marcador" : "" }) : null
       ]));
+    });
+  }
+
+  function montarSetores() {
+    var alvo = document.getElementById("lista-setores");
+    if (alvo) preencherCards(alvo, (C.feira.setores || {}).lista);
+    document.querySelectorAll("[data-cards]").forEach(function (a) {
+      preencherCards(a, pegar(a.getAttribute("data-cards")));
     });
   }
 
@@ -683,7 +696,7 @@
 
   /* ---------- Contador de marcadores (ajuda a equipe a revisar) ---------- */
   function avisarMarcadores() {
-    var n = document.querySelectorAll(".marcador, .marcador-inline, .foto-placeholder").length;
+    var n = document.querySelectorAll(".marcador, .marcador-inline, .pendente, .foto-placeholder").length;
     if (n && window.console) console.info("[Feira de Lagarto] Ainda há " + n + " marcadores/placeholders para a equipe preencher nesta página.");
   }
 
