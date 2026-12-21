@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sabores da feira — Feira de Lagarto</title>
+  <meta name="description" content="Comidas típicas, produtos da roça, farinha, beiju e derivados da mandioca e as frutas da região na feira de Lagarto-SE.">
+  <meta name="theme-color" content="#16324f">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23f5c518' stroke='%2316324f' stroke-width='3'/%3E%3Cpath d='M13 22v30M51 22v30' stroke='%2316324f' stroke-width='3'/%3E%3Cpath d='M10 12h44v12H10z' fill='%23fcf6ea'/%3E%3Cpath d='M10 12h7.3v12H10zM24.7 12H32v12h-7.3zM39.3 12h7.3v12h-7.3z' fill='%23a3341f'/%3E%3Cpath d='M8 12h48' stroke='%2316324f' stroke-width='3'/%3E%3Ccircle cx='24' cy='37' r='5' fill='%233d7a2a'/%3E%3Ccircle cx='40' cy='37' r='5' fill='%23f08a24'/%3E%3Cpath d='M15 39h34v14H15z' fill='%23b07a45' stroke='%236b4423' stroke-width='2'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Lilita+One&family=Nunito:wght@400;700;800&display=swap">
+  <link rel="stylesheet" href="css/style.css?v=20261221a">
+  <script src="conteudo/conteudo.js?v=20261221a" defer></script>
+  <script src="js/main.js?v=20261221a" defer></script>
+</head>
+<body data-pagina="sabores">
+  <a class="pular-conteudo" href="#conteudo">Pular para o conteúdo</a>
+  <header class="cabecalho" id="cabecalho"></header>
+  <noscript><p>Este site precisa do JavaScript ativado para mostrar os textos e as fotos.</p></noscript>
+
+  <main id="conteudo" tabindex="-1">
+    <header class="pagina-topo">
+      <div class="container">
+        <span class="chapeu">Da roça para a banca</span>
+        <h1>Sabores da feira</h1>
+        <p class="intro" data-texto="sabores.introducao"></p>
+        <nav class="nesta-pagina" id="nesta-pagina" aria-label="Seções desta página"></nav>
+      </div>
+    </header>
+    <div class="divisoria" aria-hidden="true"></div>
+
+    <section class="secao" id="comidas" aria-labelledby="titulo-comidas">
+      <div class="container duas-colunas">
+        <div class="texto-corrido">
+          <h2 class="secao-titulo" id="titulo-comidas">Comidas típicas</h2>
+          <div data-texto="sabores.comidas.texto"></div>
+        </div>
+        <div data-foto="sabores.comidas.foto"></div>
+      </div>
+    </section>
+
+    <section class="secao" id="roca" aria-labelledby="titulo-roca">
+      <div class="container duas-colunas invertida">
+        <div class="texto-corrido">
+          <h2 class="secao-titulo" id="titulo-roca">Produtos da roça</h2>
+          <div data-texto="sabores.roca.texto"></div>
+        </div>
+        <div data-foto="sabores.roca.foto"></div>
+      </div>
+    </section>
+
+    <section class="secao" id="mandioca" aria-labelledby="titulo-mandioca">
+      <div class="container duas-colunas">
+        <div class="texto-corrido">
+          <h2 class="secao-titulo" id="titulo-mandioca">Farinha, beiju e derivados da mandioca</h2>
+          <div data-texto="sabores.mandioca.texto"></div>
+        </div>
+        <div data-foto="sabores.mandioca.foto"></div>
+      </div>
+    </section>
+
+    <section class="secao" id="frutas" aria-labelledby="titulo-frutas">
+      <div class="container duas-colunas invertida">
+        <div class="texto-corrido">
+          <h2 class="secao-titulo" id="titulo-frutas">Frutas da região</h2>
+          <div data-texto="sabores.frutas.texto"></div>
+        </div>
+        <div data-foto="sabores.frutas.foto"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape" id="rodape"></footer>
+</body>
+</html>

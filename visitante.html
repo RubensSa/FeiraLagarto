@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ajuda ao visitante — Vaquejada em Lagarto-SE</title>
-  <meta name="description" content="Onde fica o parque, como chegar, época dos eventos, dicas e mapa.">
-  <meta name="theme-color" content="#2b1a0f">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23e8892b'/%3E%3Cpath d='M10 30c6-2 10 0 14 4l-2 3c-4-3-7-4-12-3zM54 30c-6-2-10 0-14 4l2 3c4-3 7-4 12-3zM22 34c3-4 17-4 20 0l-3 14c-1 4-13 4-14 0z' fill='%232b1a0f'/%3E%3C/svg%3E">
+  <title>Onde encontrar — Feira de Lagarto</title>
+  <meta name="description" content="Ajuda ao visitante da feira de Lagarto-SE: dias e horários, como chegar, mapa e dicas para a visita.">
+  <meta name="theme-color" content="#16324f">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23f5c518' stroke='%2316324f' stroke-width='3'/%3E%3Cpath d='M13 22v30M51 22v30' stroke='%2316324f' stroke-width='3'/%3E%3Cpath d='M10 12h44v12H10z' fill='%23fcf6ea'/%3E%3Cpath d='M10 12h7.3v12H10zM24.7 12H32v12h-7.3zM39.3 12h7.3v12h-7.3z' fill='%23a3341f'/%3E%3Cpath d='M8 12h48' stroke='%2316324f' stroke-width='3'/%3E%3Ccircle cx='24' cy='37' r='5' fill='%233d7a2a'/%3E%3Ccircle cx='40' cy='37' r='5' fill='%23f08a24'/%3E%3Cpath d='M15 39h34v14H15z' fill='%23b07a45' stroke='%236b4423' stroke-width='2'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&family=Rye&display=swap">
-  <link rel="stylesheet" href="css/style.css?v=20261214d">
-  <script src="conteudo/conteudo.js?v=20261214d" defer></script>
-  <script src="js/main.js?v=20261214d" defer></script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Lilita+One&family=Nunito:wght@400;700;800&display=swap">
+  <link rel="stylesheet" href="css/style.css?v=20261221a">
+  <script src="conteudo/conteudo.js?v=20261221a" defer></script>
+  <script src="js/main.js?v=20261221a" defer></script>
 </head>
 <body data-pagina="visitante">
   <a class="pular-conteudo" href="#conteudo">Pular para o conteúdo</a>
@@ -22,8 +22,8 @@
   <main id="conteudo" tabindex="-1">
     <header class="pagina-topo">
       <div class="container">
-        <span class="chapeu">Onde encontrar</span>
-        <h1>Ajuda ao visitante</h1>
+        <span class="chapeu">Ajuda ao visitante</span>
+        <h1>Onde encontrar</h1>
         <p class="intro" data-texto="visitante.introducao"></p>
         <nav class="nesta-pagina" id="nesta-pagina" aria-label="Seções desta página"></nav>
       </div>
@@ -44,17 +44,24 @@
           </div>
           <h3 class="subtitulo-secao">Como chegar</h3>
           <div data-texto="visitante.ondeFica.comoChegar"></div>
-          <h3 class="subtitulo-secao">Época dos eventos</h3>
-          <div data-texto="visitante.ondeFica.epoca"></div>
         </div>
         <div data-foto="visitante.ondeFica.foto"></div>
       </div>
     </section>
 
-    <section class="secao" id="dicas" aria-labelledby="titulo-dicas">
+    <section class="secao" id="horarios" aria-labelledby="titulo-horarios">
       <div class="container">
-        <h2 class="secao-titulo" id="titulo-dicas">Dicas para quem vai pela primeira vez</h2>
-        <ul class="lista-dicas" data-lista="visitante.dicas"></ul>
+        <h2 class="secao-titulo" id="titulo-horarios">Dias e horários</h2>
+        <div class="tabela-rolagem" tabindex="0" role="region" aria-labelledby="titulo-horarios">
+          <table class="tabela-horarios" id="tabela-horarios">
+            <caption>Dias e horários da feira</caption>
+            <thead>
+              <tr><th scope="col">Dia</th><th scope="col">Horário</th><th scope="col">Observação</th></tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <p class="horarios-obs texto-corrido" data-texto="visitante.horariosObservacao"></p>
       </div>
     </section>
 
@@ -63,6 +70,13 @@
         <h2 class="secao-titulo" id="titulo-mapa">Mapa</h2>
         <div class="mapa-caixa" id="mapa-caixa"></div>
         <p style="margin-top: 1rem"><a id="mapa-link" href="https://www.google.com/maps" target="_blank" rel="noopener">Abrir no Google Maps (nova aba)</a></p>
+      </div>
+    </section>
+
+    <section class="secao" id="dicas" aria-labelledby="titulo-dicas">
+      <div class="container">
+        <h2 class="secao-titulo" id="titulo-dicas">Dicas para a visita</h2>
+        <ul class="lista-dicas" data-lista="visitante.dicas"></ul>
       </div>
     </section>
 

@@ -6,7 +6,7 @@
   "use strict";
 
   var C = window.CONTEUDO;
-  var CHAVE_COOKIES = "vaquejada-lagarto-cookies"; // valor: "aceito" ou "recusado"
+  var CHAVE_COOKIES = "feira-lagarto-cookies"; // valor: "aceito" ou "recusado"
 
   /* ---------- Menu (rótulos de interface e âncoras de cada página) ---------- */
   var MENU = [
@@ -14,19 +14,21 @@
       ["destaque", "Destaque"], ["resumo", "Sobre o projeto"], ["explore", "Explore o site"] ] },
     { pagina: "quem-somos", href: "quem-somos.html", rotulo: "Quem somos", secoes: [
       ["integrantes", "Integrantes"], ["origem", "Origem do projeto"], ["referencias", "Referências"] ] },
-    { pagina: "vaquejada", href: "vaquejada.html", rotulo: "A Vaquejada", secoes: [
-      ["historia", "Origem e história"], ["disputa", "Como funciona uma disputa"],
-      ["lagarto", "Lagarto, Capital Nacional da Vaquejada"], ["cultura", "Cultura, legislação e bem-estar animal"] ] },
-    { pagina: "dia-a-dia", href: "dia-a-dia.html", rotulo: "No dia a dia", secoes: [
-      ["vaqueiros", "Vaqueiros e famílias"], ["musica", "Aboio, forró e música"],
-      ["comidas", "Comidas e festa"], ["galeria", "Galeria de fotos"] ] },
-    { pagina: "visitante", href: "visitante.html", rotulo: "Ajuda ao visitante", secoes: [
-      ["onde-fica", "Onde fica e como chegar"], ["dicas", "Dicas para a primeira vez"],
-      ["mapa", "Mapa"], ["contato", "Fale com a equipe"] ] },
+    { pagina: "feira", href: "feira.html", rotulo: "A Feira", secoes: [
+      ["historia", "História da feira"], ["dias", "Os dias de feira"],
+      ["setores", "Mercados e setores"], ["identidade", "Feira como identidade lagartense"] ] },
+    { pagina: "sabores", href: "sabores.html", rotulo: "Sabores da feira", secoes: [
+      ["comidas", "Comidas típicas"], ["roca", "Produtos da roça"],
+      ["mandioca", "Farinha, beiju e derivados da mandioca"], ["frutas", "Frutas da região"] ] },
+    { pagina: "gente-da-feira", href: "gente-da-feira.html", rotulo: "Gente da feira", secoes: [
+      ["perfis", "Perfis de feirantes"], ["galeria", "Galeria de fotos"] ] },
+    { pagina: "visitante", href: "visitante.html", rotulo: "Onde encontrar", secoes: [
+      ["onde-fica", "Onde fica e como chegar"], ["horarios", "Dias e horários"],
+      ["mapa", "Mapa"], ["dicas", "Dicas para a visita"], ["contato", "Fale com a equipe"] ] },
     { pagina: "lgpd", href: "lgpd.html", rotulo: "LGPD", secoes: [
       ["privacidade", "Quem somos"], ["dados", "Dados coletados"], ["finalidade", "Finalidade"],
       ["cookies", "Cookies"], ["direitos", "Seus direitos"], ["imagem-voz", "Uso de imagem e voz"],
-      ["contato-lgpd", "Contato"] ] }
+      ["feirantes", "Autorização dos feirantes"], ["contato-lgpd", "Contato"] ] }
   ];
 
   var paginaAtual = document.body.getAttribute("data-pagina") || "inicio";
@@ -55,10 +57,10 @@
       .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
   }
 
-  var RE_MARCADOR = /\[(TEXTO DA EQUIPE|FOTO DA EQUIPE|REVISAR PELA EQUIPE)[^\]]*\]/g;
+  var RE_MARCADOR = /\[(TEXTO DA EQUIPE|FOTO DA EQUIPE|REFERÊNCIA DA EQUIPE|REVISAR PELA EQUIPE)[^\]]*\]/g;
 
   function ehMarcador(s) {
-    return /^\s*\[(TEXTO DA EQUIPE|FOTO DA EQUIPE)/.test(String(s || ""));
+    return /^\s*\[(TEXTO DA EQUIPE|FOTO DA EQUIPE|REFERÊNCIA DA EQUIPE)/.test(String(s || ""));
   }
 
   // Texto seguro + destaque visual dos marcadores ainda não preenchidos
@@ -144,45 +146,8 @@
   function creditoTexto(foto) {
     var partes = [];
     if (foto.legenda) partes.push('<span class="legenda">' + textoComMarcadores(foto.legenda) + "</span>");
-    if (foto.credito) {
-      var autor = textoComMarcadores(foto.credito);
-      if (foto.fonte) autor = linkExterno(foto.fonte, autor);
-      var extra = "";
-      if (foto.licenca) {
-        extra = " — " + (foto.licencaUrl ? linkExterno(foto.licencaUrl, escapar(foto.licenca)) : escapar(foto.licenca));
-        if (foto.fonte) extra += ", via Wikimedia Commons";
-      }
-      partes.push('<span class="credito">Foto: ' + autor + extra + "</span>");
-    }
+    if (foto.credito) partes.push('<span class="credito">Foto: ' + textoComMarcadores(foto.credito) + "</span>");
     return partes.join("");
-  }
-
-  function linkExterno(url, htmlTexto) {
-    return '<a href="' + escapar(url) + '" target="_blank" rel="noopener noreferrer">' + htmlTexto +
-      '<span class="sr-only"> (abre em nova aba)</span></a>';
-  }
-
-  /* ---------- Créditos das imagens de terceiros (página Quem somos) ---------- */
-  function coletarFotosComFonte(obj, lista, vistos) {
-    if (!obj || typeof obj !== "object") return;
-    if (obj.arquivo && obj.fonte && !vistos[obj.arquivo]) { vistos[obj.arquivo] = true; lista.push(obj); }
-    Object.keys(obj).forEach(function (k) { coletarFotosComFonte(obj[k], lista, vistos); });
-  }
-
-  function montarCreditos() {
-    var alvo = document.getElementById("lista-creditos");
-    if (!alvo) return;
-    var fotos = [];
-    coletarFotosComFonte(C, fotos, {});
-    fotos.sort(function (a, b) { return chaveOrdem(a.credito).localeCompare(chaveOrdem(b.credito), "pt-BR"); });
-    fotos.forEach(function (f) {
-      var desc = String(f.legenda || "").replace(/^Imagem ilustrativa:\s*/i, "");
-      alvo.appendChild(el("li", { html:
-        escapar(f.credito) + ". " + escapar(desc) + " Fotografia. Wikimedia Commons. Licença: " +
-        (f.licencaUrl ? linkExterno(f.licencaUrl, escapar(f.licenca)) : escapar(f.licenca)) +
-        ". Disponível em: " + linkExterno(f.fonte, escapar(f.fonte)) +
-        ". Imagem redimensionada e comprimida para o site (arquivo " + escapar(f.arquivo) + ")." }));
-    });
   }
 
   function figura(foto, opcoes) {
@@ -268,17 +233,19 @@
     });
   }
 
-  // Selo decorativo (sol + chifres estilizados, em traço de xilogravura)
+  // Selo decorativo: banca de feira (toldo listrado + caixote com frutas)
   var SELO_SVG =
     '<svg viewBox="0 0 64 64" focusable="false">' +
-    '<circle cx="32" cy="32" r="30" fill="var(--por-do-sol)"/>' +
-    '<g fill="var(--couro-escuro)">' +
-    '<path d="M10 30c6-2 10 0 14 4l-2 3c-4-3-7-4-12-3z"/>' +
-    '<path d="M54 30c-6-2-10 0-14 4l2 3c4-3 7-4 12-3z"/>' +
-    '<path d="M22 34c3-4 17-4 20 0l-3 14c-1 4-13 4-14 0z"/>' +
-    '</g>' +
-    '<g fill="var(--areia-clara)"><circle cx="27" cy="40" r="1.8"/><circle cx="37" cy="40" r="1.8"/></g>' +
-    '<path d="M6 52h52" stroke="var(--couro-escuro)" stroke-width="3" stroke-dasharray="4 3"/>' +
+    '<circle cx="32" cy="32" r="30" fill="var(--amarelo-fruta)" stroke="var(--azul-noite)" stroke-width="2.5"/>' +
+    '<path d="M13 22v30M51 22v30" stroke="var(--azul-noite)" stroke-width="2.5"/>' +
+    '<rect x="10" y="12" width="44" height="11" fill="var(--creme)"/>' +
+    '<g fill="var(--vermelho-queimado)"><rect x="10" y="12" width="7.33" height="11"/><rect x="24.67" y="12" width="7.33" height="11"/><rect x="39.33" y="12" width="7.33" height="11"/>' +
+    '<circle cx="13.67" cy="23" r="3.67"/><circle cx="28.33" cy="23" r="3.67"/><circle cx="43" cy="23" r="3.67"/></g>' +
+    '<g fill="var(--creme)"><circle cx="21" cy="23" r="3.67"/><circle cx="35.67" cy="23" r="3.67"/><circle cx="50.33" cy="23" r="3.67"/></g>' +
+    '<path d="M8 12h48" stroke="var(--azul-noite)" stroke-width="3" stroke-linecap="round"/>' +
+    '<circle cx="23" cy="37" r="4.5" fill="var(--verde-folha)"/><circle cx="32" cy="36" r="5" fill="var(--laranja)"/><circle cx="41" cy="37" r="4.5" fill="var(--vermelho-queimado)"/>' +
+    '<rect x="15" y="39" width="34" height="14" rx="1" fill="var(--madeira)" stroke="var(--madeira-escura)" stroke-width="2"/>' +
+    '<path d="M15 44h34M15 48.5h34" stroke="var(--madeira-escura)" stroke-width="1.5"/>' +
     '</svg>';
 
   /* ---------- Navegação "Nesta página" ---------- */
@@ -319,8 +286,7 @@
         el("p", null, [el("a", { href: "lgpd.html", class: "rodape-lgpd", text: "Política de privacidade (LGPD)" })])
       ])
     ]));
-    alvo.appendChild(el("p", { class: "rodape-aviso", html: textoComMarcadores(s.avisoRodape || "") + " " +
-      '<a href="quem-somos.html#creditos-imagens">Créditos das imagens</a>.' }));
+    alvo.appendChild(el("p", { class: "rodape-aviso", html: textoComMarcadores(s.avisoRodape || "") }));
   }
 
   /* ---------- Preenchimento genérico: data-texto / data-foto / data-lista ---------- */
@@ -437,26 +403,74 @@
     });
   }
 
-  /* ---------- Página Dia a dia: relatos ---------- */
-  function montarRelatos() {
-    var alvo = document.getElementById("lista-relatos");
+  /* ---------- Página A Feira: cards de mercados e setores ---------- */
+  function montarSetores() {
+    var alvo = document.getElementById("lista-setores");
     if (!alvo) return;
-    (C.diaADia.vaqueiros.relatos || []).forEach(function (r) {
-      var art = el("article", { class: "relato" });
-      // Sem autorização assinada, a foto real não é carregada (LGPD).
-      art.appendChild(figura(r.foto));
-      var corpo = el("div", { class: "relato-corpo" }, [
-        el("blockquote", null, [el("p", { html: textoComMarcadores(r.relato) })]),
-        el("p", { class: "relato-autor" }, [
-          el("strong", { html: textoComMarcadores(r.nome) }),
-          el("span", { html: textoComMarcadores(r.descricao) }) ])
+    ((C.feira.setores || {}).lista || []).forEach(function (s, i) {
+      alvo.appendChild(el("li", { class: "setor setor-" + (i % 4) }, [
+        figura(s.foto),
+        el("h3", { class: "setor-nome" }, [el("span", { class: "etiqueta", html: textoComMarcadores(s.nome) })]),
+        el("p", { html: textoComMarcadores(s.texto), class: ehMarcador(s.texto) ? "marcador" : "" })
+      ]));
+    });
+  }
+
+  /* ---------- Página Gente da feira: perfis de feirantes ---------- */
+  var ICONE_PESSOA =
+    '<svg class="icone-pessoa" viewBox="0 0 48 48" aria-hidden="true" focusable="false">' +
+    '<circle cx="24" cy="17" r="8" fill="currentColor"/>' +
+    '<path d="M8 42c1-9 8-14 16-14s15 5 16 14z" fill="currentColor"/></svg>';
+
+  function montarPerfis() {
+    var alvo = document.getElementById("lista-perfis");
+    if (!alvo) return;
+    (C.genteDaFeira.perfis || []).forEach(function (p) {
+      // LGPD: sem autorização (autorizado: false) não mostra foto nem nome.
+      var autorizado = p.autorizado === true;
+      var art = el("article", { class: "perfil" + (autorizado ? "" : " perfil-anonimo") });
+      if (autorizado) {
+        art.appendChild(figura(p.foto));
+      } else {
+        art.appendChild(el("div", { class: "perfil-oculto", role: "img",
+          "aria-label": "Foto não divulgada: o feirante ainda não autorizou o uso de imagem" }, [
+          el("span", { html: ICONE_PESSOA }),
+          el("span", { class: "perfil-oculto-texto", text: "Foto não divulgada" }) ]));
+      }
+      var dados = el("dl", { class: "perfil-dados" });
+      if (p.tempoNaFeira) {
+        dados.appendChild(el("dt", { text: "Na feira há" }));
+        dados.appendChild(el("dd", { html: textoComMarcadores(p.tempoNaFeira) }));
+      }
+      if (p.banca) {
+        dados.appendChild(el("dt", { text: "Banca" }));
+        dados.appendChild(el("dd", { html: textoComMarcadores(p.banca) }));
+      }
+      var corpo = el("div", { class: "perfil-corpo" }, [
+        el("h3", { class: "perfil-nome", html: autorizado ? textoComMarcadores(p.nome) : "Feirante" }),
+        dados,
+        el("blockquote", null, [el("p", { html: textoComMarcadores(p.relato) })])
       ]);
-      if (!fotoAutorizada(r.foto)) {
+      if (!autorizado) {
         corpo.appendChild(el("p", { class: "aviso-autorizacao",
-          text: "Aguardando autorização de uso de imagem e voz — a foto só aparece depois que a autorização for assinada." }));
+          text: "Aguardando autorização de uso de imagem e voz — o nome e a foto só aparecem depois que a autorização for assinada." }));
       }
       art.appendChild(corpo);
       alvo.appendChild(art);
+    });
+  }
+
+  /* ---------- Página Onde encontrar: dias e horários ---------- */
+  function montarHorarios() {
+    var alvo = document.getElementById("tabela-horarios");
+    if (!alvo) return;
+    var corpo = alvo.querySelector("tbody");
+    (C.visitante.diasHorarios || []).forEach(function (h) {
+      corpo.appendChild(el("tr", null, [
+        el("th", { scope: "row", html: textoComMarcadores(h.dia) }),
+        el("td", { html: textoComMarcadores(h.horario) }),
+        el("td", { html: textoComMarcadores(h.observacao || "—") })
+      ]));
     });
   }
 
@@ -464,7 +478,7 @@
   function montarGaleria() {
     var alvo = document.getElementById("lista-galeria");
     if (!alvo) return;
-    var fotos = C.diaADia.galeria || [];
+    var fotos = C.genteDaFeira.galeria || [];
     var faltando = {};
 
     fotos.forEach(function (f, i) {
@@ -531,7 +545,8 @@
   function montarMapa() {
     var alvo = document.getElementById("mapa-caixa");
     if (!alvo) return;
-    var busca = C.visitante.ondeFica.buscaMapa || "Lagarto - SE";
+    // Enquanto a equipe não preencher buscaMapa, o mapa mostra a cidade.
+    var busca = C.visitante.buscaMapa && !ehMarcador(C.visitante.buscaMapa) ? C.visitante.buscaMapa : "Lagarto - SE";
     var url = "https://www.google.com/maps?q=" + encodeURIComponent(busca) + "&output=embed";
     var linkExterno = document.getElementById("mapa-link");
     if (linkExterno) linkExterno.href = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(busca);
@@ -669,7 +684,7 @@
   /* ---------- Contador de marcadores (ajuda a equipe a revisar) ---------- */
   function avisarMarcadores() {
     var n = document.querySelectorAll(".marcador, .marcador-inline, .foto-placeholder").length;
-    if (n && window.console) console.info("[Vaquejada] Ainda há " + n + " marcadores/placeholders para a equipe preencher nesta página.");
+    if (n && window.console) console.info("[Feira de Lagarto] Ainda há " + n + " marcadores/placeholders para a equipe preencher nesta página.");
   }
 
   /* ---------- Início ---------- */
@@ -687,8 +702,9 @@
     montarCards();
     montarEquipe();
     montarReferencias();
-    montarCreditos();
-    montarRelatos();
+    montarSetores();
+    montarPerfis();
+    montarHorarios();
     montarGaleria();
     montarMapa();
     montarFormulario();
