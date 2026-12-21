@@ -183,9 +183,9 @@ var CONTEUDO = {
         "Com o crescimento da cidade, a feira ganhou mercados cobertos, como o Mercado das Verduras, o Mercado da Banana e o mercado de carnes, mas manteve as bancas ao ar livre sob lonas e toldos. Essa mistura de estrutura nova e tradição antiga é uma das marcas da feira até hoje. O Mercado Municipal Rosendo Ribeiro, construído em 1964, tornou-se um dos símbolos dessa história, e em 2017 a feira ganhou o Mercado José Corrêa Sobrinho, ampliando a estrutura coberta para feirantes e fregueses."
       ],
       foto: {
-        arquivo: "img/feira-entrada-mercado-frango.jpg",
+        arquivo: "img/home-hero.jpg",
         autorizada: true,
-        alt: "Entrada do mercado do frango, com bancas de frutas e toldos coloridos ao lado",
+        alt: "Bancas de frutas e verduras sob lonas, com fregueses circulando pela feira",
         legenda: "",
         credito: CREDITO_FOTOS
       }
