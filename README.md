@@ -224,7 +224,7 @@ Em **vercel.com**, entre com a conta do GitHub, clique em **Add New → Project*
 - [ ] Nomes dos mercados e setores conferidos.
 - [ ] Dias e horários da feira, endereço e `buscaMapa` conferidos.
 - [ ] `COLOQUE_O_EMAIL_AQUI` trocado pelo e-mail real em `EMAIL_CONTATO` (`conteudo.js`).
-- [ ] Nome da professora preenchido (`site > professora`, em `conteudo.js`).
+- [x] Nome da professora preenchido (`site > professora`, em `conteudo.js`).
 - [ ] Site publicado no GitHub Pages e todas as páginas conferidas pelo link público.
 - [ ] Site testado no celular.
 

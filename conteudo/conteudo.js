@@ -51,7 +51,7 @@ var CONTEUDO = {
     disciplina: "Gerência de Projetos",
     instituicao: "IFS — Instituto Federal de Sergipe",
     curso: "Sistemas de Informação — Gestão de Projetos",
-    professora: "[TEXTO DA EQUIPE: nome completo da professora orientadora]",
+    professora: "Rosana Rocha Siqueira",
     semestre: "2026.2",
     emailContato: EMAIL_CONTATO,
     // Aviso no fim do rodapé de todas as páginas
